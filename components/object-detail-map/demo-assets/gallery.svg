@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">A carved clay relief on a pale museum plate with three numbered detail callouts</title>
+<defs><pattern id="slip" width="19" height="15" patternUnits="userSpaceOnUse"><path d="M2 9h3m7 4h2m0-10h1" stroke="#aa8b68" opacity=".52"/></pattern><pattern id="mat" width="21" height="16" patternUnits="userSpaceOnUse"><path d="M3 4h1m9 8h1" stroke="#899e8a" opacity=".34"/></pattern></defs>
+<path d="M0 0h540v720H0z" fill="#eae8d8"/><path d="M33 34h474v651H33z" fill="none" stroke="#a0a28c"/>
+<g fill="#435f50" font-family="Georgia,serif"><text x="55" y="79" font-size="21" letter-spacing="4">MERIDIAN</text><text x="55" y="134" font-size="43">Object Detail Map</text></g><path d="M55 152h430m-430 472h430" stroke="#9da88f"/>
+<path d="M62 192h417v377H62z" fill="#e2e6d5" stroke="#9ba893"/><path d="M72 202h397v356H72z" fill="url(#mat)" stroke="#b1baa4"/>
+<path d="M147 270q36-21 80-17l31 9 6-5 9 7q58-9 103 15l28 37-14 155-42 34-188-8-35-24-16-149z" transform="translate(5 9)" fill="#715d46" opacity=".21"/>
+<path d="M147 270q36-21 80-17l31 9 6-5 9 7q58-9 103 15l28 37-14 155-42 34-188-8-35-24-16-149z" fill="#d8b58e" stroke="#a18062" stroke-width="2"/>
+<path d="M147 270q36-21 80-17l31 9 6-5 9 7q58-9 103 15l28 37-14 155-42 34-188-8-35-24-16-149z" fill="url(#slip)"/>
+<path d="M151 285q38-20 84-14l23 7 13-6 90 17 28 35-12 140-39 27-173-6-27-22-16-138z" fill="none" stroke="#ad8769" stroke-width="2"/>
+<path d="M168 378q49-54 119-47 32 1 73 28l-29 8-6 28-19-15q-49 23-99 8l-25 10z" fill="#c59b76" stroke="#a67d60" stroke-width="2"/>
+<path d="M180 371q56-35 106-30 30 2 62 19m-144 8q60-23 108-13m-139 97 24-16m-39 10 24-16m-38 8 24-15m111-20 35 3-1 21-36-4z" fill="none" stroke="#9c7352" stroke-width="2"/>
+<circle cx="323" cy="357" r="4" fill="#856347"/>
+<path d="M260 268H88m216 154h148M166 453H89" stroke="#805c4d" stroke-dasharray="5 3"/>
+<g fill="#f5d193" stroke="#805146" stroke-width="2"><circle cx="260" cy="268" r="12"/><circle cx="304" cy="422" r="12"/><circle cx="166" cy="453" r="12"/></g>
+<g fill="#62483c" text-anchor="middle" font-family="monospace" font-size="13" font-weight="bold"><text x="260" y="273">1</text><text x="304" y="427">2</text><text x="166" y="458">3</text></g>
+<text x="55" y="653" fill="#57705d" font-family="monospace" font-size="14" letter-spacing="1.5">STUDY PLATE / RELIEF D-05</text>
+</svg>
