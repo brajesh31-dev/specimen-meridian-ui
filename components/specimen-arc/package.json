@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/specimen-arc",
+  "version": "1.0.0",
+  "description": "A curved draggable gallery with accessible specimen inspection and bounded inertial settling.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/specimen-meridian-ui.git",
+    "directory": "components/specimen-arc"
+  },
+  "homepage": "https://brajesh31-dev.github.io/specimen-meridian-ui/components/specimen-arc/demo.html",
+  "keywords": [
+    "web-components",
+    "gallery",
+    "museum",
+    "carousel",
+    "specimen-meridian"
+  ]
+}
