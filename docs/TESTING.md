@@ -16,6 +16,7 @@ Test the real component from the standalone demo, in addition to the gallery rou
 - [Exercise Specimen Compare](#exercise-specimen-compare)
 - [Exercise Archive Drawer List](#exercise-archive-drawer-list)
 - [Exercise Shelf Pagination](#exercise-shelf-pagination)
+- [Exercise Collection Bookmark Tray](#exercise-collection-bookmark-tray)
 
 ## Run a local preview
 
@@ -87,3 +88,7 @@ Run `node scripts/archive-drawer-browser.mjs` after the build. Verify initial st
 ## Exercise Shelf Pagination
 
 Run `node scripts/shelf-pagination-browser.mjs` after building. Check the first, second and partial last page; verify bounded navigation, a direct jump, only changed events, and zero state for an empty catalogue. Check the 390px reduced-motion touch route.
+
+## Exercise Collection Bookmark Tray
+
+Run `node scripts/bookmark-tray-browser.mjs` after the build. Select items out of catalogue order, check literal selected order, remove and undo, then fill the tray to its capacity. Verify focus and immutable events, and repeat a true touch path at 390px in reduced-motion mode.
