@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">Numbered museum shelf cards beside a paper page ticket in a pale catalogue drawer</title>
+<defs><pattern id="grain" width="19" height="17" patternUnits="userSpaceOnUse"><path d="M2 9h2m10 4h1" stroke="#827961" opacity=".2"/></pattern><pattern id="rules" width="12" height="14" patternUnits="userSpaceOnUse"><path d="M0 13h12" stroke="#c3b696" stroke-width=".7"/></pattern></defs>
+<path d="M0 0h540v720H0z" fill="#e9e7d5"/><path d="M0 0h540v720H0z" fill="url(#grain)"/><path d="M33 34h474v651H33z" fill="none" stroke="#a5a58b"/>
+<g fill="#435f50" font-family="Georgia,serif"><text x="55" y="79" font-size="21" letter-spacing="4">MERIDIAN</text><text x="55" y="134" font-size="43">Shelf Pagination</text></g><path d="M55 152h430m-430 472h430" stroke="#a3a68c"/>
+<path d="M70 197h398v383H70z" fill="#cfdcc7" stroke="#9faa93"/><path d="M81 208h377v361H81z" fill="#e2e6d1" stroke="#afbaa2"/>
+<g transform="translate(98 224) rotate(-5 151 110)">
+ <path d="M7 8h290v101H7z" fill="#71705a" opacity=".22"/><path d="M0 0h290v101H0z" fill="#f7ecd0" stroke="#a4987c"/>
+ <path d="M12 13h267v75H12z" fill="url(#rules)"/><path d="M64 13v75" stroke="#b39c7e"/>
+ <text x="18" y="42" font-family="monospace" font-size="17" fill="#6a634d">01</text><text x="75" y="48" font-family="Georgia,serif" font-size="26" fill="#4f6654">Tide cup</text>
+</g>
+<g transform="translate(111 307) rotate(3 145 49)">
+ <path d="M7 8h290v101H7z" fill="#71705a" opacity=".22"/><path d="M0 0h290v101H0z" fill="#f5eacc" stroke="#a4987c"/>
+ <path d="M12 13h267v75H12z" fill="url(#rules)"/><path d="M64 13v75" stroke="#b39c7e"/>
+ <text x="18" y="42" font-family="monospace" font-size="17" fill="#6a634d">02</text><text x="75" y="48" font-family="Georgia,serif" font-size="26" fill="#4f6654">Fluted rim</text>
+</g>
+<g transform="translate(122 392) rotate(-3 145 49)">
+ <path d="M7 8h290v101H7z" fill="#71705a" opacity=".22"/><path d="M0 0h290v101H0z" fill="#fcf1d7" stroke="#a4987c"/>
+ <path d="M12 13h267v75H12z" fill="url(#rules)"/><path d="M64 13v75" stroke="#b39c7e"/>
+ <text x="18" y="42" font-family="monospace" font-size="17" fill="#6a634d">03</text><text x="75" y="48" font-family="Georgia,serif" font-size="26" fill="#4f6654">Index shard</text>
+</g>
+<path d="M244 510h193v49H244z" fill="#f6e8c7" stroke="#a89b7d"/><path d="M256 534h169" stroke="#ad9e81" stroke-dasharray="4 3"/>
+<g fill="#626b55" font-family="monospace" font-size="13" text-anchor="middle"><text x="340" y="527">PAGE 1 / 3</text><text x="340" y="551">ITEMS 1–3 OF 7</text></g>
+<text x="55" y="653" fill="#57705d" font-family="monospace" font-size="14" letter-spacing="1.5">CATALOGUE DRAWER / PAGE TICKET</text>
+</svg>
