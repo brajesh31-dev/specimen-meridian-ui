@@ -1,0 +1,52 @@
+# Specimen Meridian architecture
+
+Specimen Meridian UI turns a short sequence of original ceramic studies into an inspectable collection. Specimen Arc is the first control. Its curved presentation helps visitors follow an order, but that curve is not the data model or the only way to navigate.
+
+## Contents
+
+- [Source boundaries](#source-boundaries)
+- [Navigation and inspection](#navigation-and-inspection)
+- [What the host controls](#what-the-host-controls)
+- [Extending the collection](#extending-the-collection)
+
+## Source boundaries
+
+| Layer | Owns | Boundary |
+| --- | --- | --- |
+| Specimen Arc | Registration of `<sm-specimen-arc>`, bounded navigation, visual settle, and detail focus | Must not depend on the gallery page or another UI component |
+| Component demo | Original study images and specimen labels, the integration example, and an observable result | Imports the actual module; no second implementation of the interaction |
+| Gallery | Discovery, meaningful image previews, and routes into independently usable demos | Does not decide whether an install artifact is published |
+| Host integration | The meaning of records, labels, optional persistence, and application routing | Consumes the documented public contract instead of reading internal geometry |
+| Build and release | Static output, integrity checks, version evidence, and channel verification | Does not infer package publication from a Pages deployment |
+
+An asset can be needed by a demo without being needed by the module. Keep the demo images replaceable in an independent host. Ship only intentionally included artwork in a consumer archive and document its license and purpose.
+
+## Navigation and inspection
+
+```mermaid
+flowchart LR
+  P["Pointer movement"] --> A["Provisional arc position"]
+  A --> D{"Accept or cancel?"}
+  D -->|"Cancel"| C["Keep the previous selection"]
+  D -->|"Accept or settle"| S["Committed specimen"]
+  B["Keyboard or native navigation buttons"] --> S
+  S --> R["Visible name and selected state"]
+  R --> H["Optional host readout"]
+  R --> O["Explicit detail action"]
+  O --> F["Focus enters dialog"]
+  F --> X["Dismiss and restore focus"]
+```
+
+Assign a `.specimens` collection and read the committed record through the frozen `.value` snapshot, or use the `.selectedId` getter and setter. A changed settled selection emits `specimenarcchange` with frozen `{id,specimen,source}` detail; the source distinguishes pointer, keyboard, and button input. Opening or closing local detail is separate from that selection event. In a pointer review, distinguish visual position under the hand from the committed specimen after release. On keyboard, movement and activation must remain predictable; selecting a piece is different from opening its detail.
+
+Motion is feedback, not state storage. The bounded settle may make the physical continuation legible, but an unavailable or canceled effect must not strand a selection. Reduced motion can shorten or remove the settle while still delivering the intended result and focused controls. If the dialog is dismissed, restore focus to its opener where it still exists and verify a useful fallback when it does not.
+
+## What the host controls
+
+The host provides original or properly licensed specimen content and meaningful names. It owns any measurements, descriptions, storage, or application actions layered on the demo. Keep visitor-provided text out of arbitrary HTML. Where an integration shows counts or coordinates, render them as a readout from public state; don't watch transforms or depend on Shadow DOM class names.
+
+Read the [integration guide](INTEGRATION.md) for persistence and data boundaries, and the [privacy guide](PRIVACY.md) before connecting analytics or remote imagery to a collection.
+
+## Extending the collection
+
+Add a component only when it gives a visitor a distinct useful task, with a coherent original visual language. Define committed behavior and cancellation before tuning animation. Provide a keyboard route, a touch route, reduced-motion behavior, and a standalone example. Include one stable integration contract and behavior tests that don't assume a particular transition duration. Review [accessibility](ACCESSIBILITY.md), [testing](TESTING.md), and [release evidence](RELEASE.md) separately.
