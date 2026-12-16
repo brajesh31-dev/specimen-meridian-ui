@@ -81,7 +81,13 @@
              <svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false" width="14" height="14"><path d="M8 3v10m-4-4 4 4 4-4" stroke="currentColor" fill="none"/></svg>
             </a>
           </nav>
-          <p class="release-note">Standalone module from this gallery. A source download is not a versioned package release.</p>
+          <div class="release-install" aria-label="Specimen Arc installation">
+            <p class="folio-label">GITHUB PACKAGES / 1.0.0</p>
+            <code id="arc-install" tabindex="0">npm install @brajesh31-dev/specimen-arc@1.0.0</code>
+            <button type="button" data-install-copy="arc-install" hidden>Copy Specimen Arc install command</button>
+            <p id="arc-install-status" role="status" class="release-note"></p>
+            <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-arc-v1.0.0">View checksummed release</a>
+          </div>
         </div>
       </article>
     </section>
@@ -100,5 +106,6 @@
     <nav aria-label="Site information"><a href="./README.md">Documentation</a><a href="./LICENSE">MIT License</a></nav>
   </footer>
 </div>
+<script type="module" src="./gallery.js"></script>
 </body>
 </html>
