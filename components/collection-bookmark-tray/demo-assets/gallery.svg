@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">Botanical specimen labels sliding into a pale paper collection envelope</title>
+<defs><pattern id="grain" width="19" height="17" patternUnits="userSpaceOnUse"><path d="M2 9h2m10 4h1" stroke="#827961" opacity=".2"/></pattern><pattern id="paper" width="15" height="11" patternUnits="userSpaceOnUse"><path d="M2 3h1m4 6h3" stroke="#8f9a7a" opacity=".31"/></pattern></defs>
+<path d="M0 0h540v720H0z" fill="#ebe8d6"/><path d="M0 0h540v720H0z" fill="url(#grain)"/><path d="M33 34h474v651H33z" fill="none" stroke="#a5a58b"/>
+<g fill="#435f50" font-family="Georgia,serif"><text x="55" y="79" font-size="21" letter-spacing="4">MERIDIAN</text><text x="55" y="129" font-size="36">Collection Bookmark Tray</text></g>
+<path d="M55 152h430m-430 472h430" stroke="#a3a68c"/>
+<path d="M83 324l188-106 188 105v248H83z" fill="#697962" opacity=".23"/><path d="M75 314l190-108 190 108v248H75z" fill="#cddbc4" stroke="#8fa084"/>
+<path d="M92 322l173-93 173 93v219H92z" fill="#dae2cd" stroke="#a6b49a"/>
+<g transform="translate(121 263) rotate(-14 60 93)">
+ <path d="M0 0h94l20 19v166H0z" fill="#e4d8b5" stroke="#a49370"/><path d="M9 9h79l17 14v151H9z" fill="none" stroke="#baa986"/>
+ <text x="11" y="32" fill="#5a6850" font-family="monospace" font-size="13">M-01</text>
+ <g fill="none" stroke="#7d8d6d" stroke-width="1.5"><path d="M53 134q6-39-4-72m8 53q20-6 29-23m-30 6q-15-8-25-23m23 12q13-8 18-21m-19 67q-13-6-27-9"/></g>
+</g>
+<g transform="translate(211 236) rotate(3 59 100)">
+ <path d="M0 0h105l17 19v180H0z" fill="#f6edcf" stroke="#a69b7c"/><path d="M9 9h91l13 15v166H9z" fill="none" stroke="#c0b28f"/>
+ <text x="13" y="34" fill="#5a6850" font-family="monospace" font-size="13">M-02</text>
+ <g fill="none" stroke="#738c71" stroke-width="1.6"><path d="M61 151V62m0 21Q49 68 41 70m20 27Q40 87 31 91m30 19Q40 103 36 110m25 13Q45 120 43 129m17-46q15-17 22-15m-22 30q23-15 28-8m-28 22q21-9 27-1m-26 15q16-5 20 1"/></g>
+</g>
+<g transform="translate(319 269) rotate(14 49 84)">
+ <path d="M0 0h86l13 15v171H0z" fill="#d1ddc7" stroke="#91a284"/><path d="M8 9h73l10 9v157H8z" fill="none" stroke="#a3b19a"/>
+ <text x="13" y="33" fill="#5a6850" font-family="monospace" font-size="13">M-03</text>
+ <g fill="none" stroke="#729379" stroke-width="1.6"><path d="M43 139q22-33 19-72m-19 72q-2-44-8-68m8 68q30-16 38-42m-39 40q-17-14-21-35"/></g>
+</g>
+<path d="M75 353l190 95 190-95v209H75z" fill="#e3e6cb" stroke="#9dac8d" stroke-width="2"/><path d="M75 353l190 95 190-95v209H75z" fill="url(#paper)"/><path d="M75 562l190-114 190 114" fill="none" stroke="#a6b293"/>
+<rect x="160" y="493" width="211" height="40" fill="#f6edd0" stroke="#a6a988"/>
+<text x="266" y="519" fill="#536952" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="1.5">WORKING SET / B-10</text>
+<text x="55" y="653" fill="#57705d" font-family="monospace" font-size="14" letter-spacing="1.5">COLLECTION SHORTLIST / ENVELOPE</text>
+</svg>
