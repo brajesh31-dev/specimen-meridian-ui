@@ -15,6 +15,7 @@ Test the real component from the standalone demo, in addition to the gallery rou
 - [Exercise Loan Window](#exercise-loan-window)
 - [Exercise Specimen Compare](#exercise-specimen-compare)
 - [Exercise Archive Drawer List](#exercise-archive-drawer-list)
+- [Exercise Shelf Pagination](#exercise-shelf-pagination)
 
 ## Run a local preview
 
@@ -82,3 +83,7 @@ Run `node scripts/specimen-compare-browser.mjs` after building. Verify that swap
 ## Exercise Archive Drawer List
 
 Run `node scripts/archive-drawer-browser.mjs` after the build. Verify initial state, a keyboard toggle with retained focus, single mode closing the previous panel, multiple mode retaining multiple rows, an immutable event, and 390px reduced-motion touch.
+
+## Exercise Shelf Pagination
+
+Run `node scripts/shelf-pagination-browser.mjs` after building. Check the first, second and partial last page; verify bounded navigation, a direct jump, only changed events, and zero state for an empty catalogue. Check the 390px reduced-motion touch route.
