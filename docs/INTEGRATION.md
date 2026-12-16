@@ -10,6 +10,7 @@ Use a verified standalone module or an install artifact once that artifact is av
 - [When not to use an arc](#when-not-to-use-an-arc)
 - [Integrate Exhibit Filter](#integrate-exhibit-filter)
 - [Use Display Fit Gauge](#use-display-fit-gauge)
+- [Use Accession Timeline](#use-accession-timeline)
 
 ## Use a standalone module
 
@@ -67,3 +68,7 @@ Pass stable globally unique option IDs and each record’s matching tags to `<sm
 ## Use Display Fit Gauge
 
 Set the host `.settings` property with a specimen rectangle, a mount rectangle, per-side clearance in millimeters, and the turn flag. Read `.assessment` for the current draft, or use `.value` and `displayfitgaugechange` for the applied planning state. Do not persist a draft as if it were accepted or use the component to approve physical installations.
+
+## Use Accession Timeline
+
+Pass ordered records to `<sm-accession-timeline>` through `.events`. Stable IDs can restore a view using `.selectedId`. An explicitly shown date label is a human record, not a machine-sortable date; supply separate ordering. Consume `accessiontimelinechange` only for a visitor’s changed selection.
