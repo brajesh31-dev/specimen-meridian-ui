@@ -10,6 +10,7 @@ Specimen Meridian UI turns a short sequence of original ceramic studies into an 
 - [Extending the collection](#extending-the-collection)
 - [Exhibit Filter decision state](#exhibit-filter-decision-state)
 - [Fit gauge geometry](#fit-gauge-geometry)
+- [Accession Timeline ordering](#accession-timeline-ordering)
 
 ## Source boundaries
 
@@ -60,3 +61,7 @@ A facet is a labeled group of option IDs; records reference those IDs by tag. Th
 ## Fit gauge geometry
 
 The display model compares a rectangular footprint to another rectangle. Add twice the requested per-side clearance to each dimension after applying the optional quarter turn, then subtract required dimensions from mount width and depth. Zero remaining space is accepted. Positive results on both axes evaluate geometry only; they say nothing about safe installation or object load. The draft is separate from the dimensions accepted by Apply.
+
+## Accession Timeline ordering
+
+Sort event records by the host’s explicit numeric order and preserve input position for ties. Keep date labels literal; an unknown date or a range is not parsed into an invented instant. A changed selection emits one immutable event. The selected note is a view of the supplied record and makes no independent assurance about provenance.
