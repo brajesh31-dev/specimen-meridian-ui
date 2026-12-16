@@ -22,6 +22,7 @@ Specimen Meridian studies the space between a gallery overview and a close look.
 - [📚 Documentation and support](#documentation-and-support)
 - [⚖️ License and artwork](#license-and-artwork)
 - [🗂️ Explore Exhibit Filter](#explore-exhibit-filter)
+- [📐 Explore Display Fit Gauge](#explore-display-fit-gauge)
 
 ## Tour the first study
 
@@ -39,6 +40,12 @@ The demo pairs four forms with clear captions: a celadon knot, an ochre shell, a
 [Try Exhibit Filter](https://brajesh31-dev.github.io/specimen-meridian-ui/components/exhibit-filter/demo.html) · [Read its API](components/exhibit-filter/README.md)
 
 Exhibit Filter helps people combine options across a small catalog. A porcelain or stoneware selection broadens the materials that match. Adding a finish such as matte narrows the result set. The preview count changes before the record list; **Apply filters** publishes the draft to the local result state.
+
+## Explore Display Fit Gauge
+
+[Try Display Fit Gauge](https://brajesh31-dev.github.io/specimen-meridian-ui/components/display-fit-gauge/demo.html) · [Read its API](components/display-fit-gauge/README.md)
+
+Display Fit Gauge compares rectangles in millimeters. The required footprint includes both sides of the requested clearance. A 90° turn swaps specimen width and depth, and the visual outline and readable remaining dimensions update together. Apply records the chosen geometry only; it does not assess the mount's strength, stability, or suitability for an actual object.
 
 ## Bring your own specimens
 
