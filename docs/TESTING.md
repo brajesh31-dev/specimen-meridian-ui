@@ -9,6 +9,7 @@ Test the real component from the standalone demo, in addition to the gallery rou
 - [Check requests and presentation](#check-requests-and-presentation)
 - [Record evidence by channel](#record-evidence-by-channel)
 - [Exercise Exhibit Filter](#exercise-exhibit-filter)
+- [Exercise Display Fit Gauge](#exercise-display-fit-gauge)
 
 ## Run a local preview
 
@@ -52,3 +53,7 @@ Record the exact revision, path, environment, observed state, and check status. 
 ## Exercise Exhibit Filter
 
 Run `node scripts/exhibit-filter-browser.mjs` on a staged gallery. Use real keyboard input on a named checkbox, check the preview count without changing the result list, then Apply once. Verify Cancel restores the applied selection, empty results are readable, and a 390px touch interaction works with reduced motion.
+
+## Exercise Display Fit Gauge
+
+On a built gallery, run `node scripts/display-fit-browser.mjs`. The fixture fails as drawn and fits when turned. Check both dimensions, then confirm a canceled change restores prior settings without an event. Test the inclusive zero-remainder case with millimeter inputs and the turn interaction at 390px with reduced motion.
