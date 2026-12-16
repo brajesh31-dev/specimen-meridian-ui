@@ -6,6 +6,12 @@ Published component entries describe verified GitHub Packages and release archiv
 
 No changes since the verified component release.
 
+## Display Fit Gauge 1.0.0
+
+[Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/display-fit-gauge) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/display-fit-gauge-v1.0.0) verified.
+
+- Check both rectangular footprint orientations with exact per-side clearance, explicit apply, and keyboard or touch.
+
 ## Exhibit Filter 1.0.0
 
 [Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/exhibit-filter) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/exhibit-filter-v1.0.0) verified.
