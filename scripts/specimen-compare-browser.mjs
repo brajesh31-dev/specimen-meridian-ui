@@ -11,6 +11,11 @@ async function open(options){
   const page=await(await browser.newContext(options)).newPage();
   page.on('pageerror',e=>errors.push(e.message));
   assert((await page.goto(base))?.ok());
+  if(options.permissions?.includes('clipboard-read')){
+    await page.getByRole('button',{name:'Copy Specimen Compare install command',exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector('#compare-install-status')?.textContent==='Install command copied.');
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),'npm install @brajesh31-dev/specimen-compare@1.0.0');
+  }
   await page.getByRole('link',{name:'Try Specimen Compare',exact:true}).click();
   await page.evaluate(()=>customElements.whenDefined('sm-specimen-compare'));
   const card=page.locator('sm-specimen-compare');
@@ -25,7 +30,7 @@ async function open(options){
 try{
   for(let i=0;;i++){try{if((await fetch(base)).ok)break;}catch(e){if(i===49)throw e;}if(i===49)throw Error('No preview server');await new Promise(r=>setTimeout(r,70));}
   browser=await chromium.launch({executablePath:process.env.MERIDIAN_CHROMIUM||undefined,args:['--no-sandbox']});
-  const d=await open({viewport:{width:1360,height:1000}});
+  const d=await open({viewport:{width:1360,height:1000},permissions:['clipboard-read','clipboard-write']});
   assert.deepEqual(await d.ids(),['mist-cup','reed-dish']);
   assert((await d.table.innerText()).includes('Unknown'));
   await d.side('Right specimen').selectOption('river-flask');
