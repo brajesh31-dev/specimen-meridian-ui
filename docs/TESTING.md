@@ -12,6 +12,7 @@ Test the real component from the standalone demo, in addition to the gallery rou
 - [Exercise Display Fit Gauge](#exercise-display-fit-gauge)
 - [Exercise Accession Timeline](#exercise-accession-timeline)
 - [Exercise Object Detail Map](#exercise-object-detail-map)
+- [Exercise Loan Window](#exercise-loan-window)
 
 ## Run a local preview
 
@@ -67,3 +68,7 @@ Run `node scripts/accession-timeline-browser.mjs` after building. Verify keyboar
 ## Exercise Object Detail Map
 
 Run `node scripts/object-detail-browser.mjs` after the site build. Activate a callout by keyboard from the index and confirm the note and plate agree. Select a different callout on the plate and check the same note region and immutable event. Repeat with actual narrow touch and reduced motion.
+
+## Exercise Loan Window
+
+Run `node scripts/loan-window-browser.mjs` after building. Check inclusive endpoints and an internal blackout, restoring the latest applied dates on Cancel, keyboard application, and the narrow reduced-motion touch route.
