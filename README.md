@@ -27,6 +27,7 @@ Specimen Meridian studies the space between a gallery overview and a close look.
 - [🔍 Explore Object Detail Map](#explore-object-detail-map)
 - [📅 Explore Loan Window](#explore-loan-window)
 - [⚖️ Explore Specimen Compare](#explore-specimen-compare)
+- [🗄️ Explore Archive Drawer List](#explore-archive-drawer-list)
 
 ## Tour the first study
 
@@ -74,6 +75,12 @@ Loan Window edits a local range of calendar days. Both endpoints are included; t
 [Try Specimen Compare](https://brajesh31-dev.github.io/specimen-meridian-ui/components/specimen-compare/demo.html) · [Read its API](components/specimen-compare/README.md)
 
 Specimen Compare reads two host records into a labeled table. Rows with matching values can be hidden without hiding differences or unknown values. The two selections can be swapped, and choosing the same specimen intentionally is allowed. Illustrations are descriptive shapes, not measurements or photographs of the supplied records.
+
+## Explore Archive Drawer List
+
+[Try Archive Drawer List](https://brajesh31-dev.github.io/specimen-meridian-ui/components/archive-drawer-list/demo.html) · [Read its API](components/archive-drawer-list/README.md)
+
+Archive Drawer List gives curator notes a reliable disclosure UI. Choose a single-open mode when you want a compact reading view, or keep multiple drawers open for comparison. Native buttons indicate which note is expanded. The unfolding paper is decorative and not needed to reach the text.
 
 ## Bring your own specimens
 
