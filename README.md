@@ -4,7 +4,7 @@
 
 **An interactive field museum for the browser.** Browse a short collection, settle on an object, and open its label without losing your place.
 
-[Gallery source](index.html) · [Try Specimen Arc](components/specimen-arc/demo.html) · [Component API](components/specimen-arc/README.md)
+[Live gallery](https://brajesh31-dev.github.io/specimen-meridian-ui/) · [Gallery source](index.html) · [Try Specimen Arc](components/specimen-arc/demo.html) · [Component API](components/specimen-arc/README.md)
 
 <img src="art/collection-plate.svg" width="900" alt="An indigo ceramic halo, a jade knot, and a rust shell displayed as three firing studies">
 
@@ -38,8 +38,19 @@ The demo pairs four forms with clear captions: a celadon knot, an ochre shell, a
 | Route | Status | How to use it |
 | --- | --- | --- |
 | Standalone JavaScript | Available in this source tree | Copy [the module](components/specimen-arc/index.js) as `specimen-arc.js` and load it with a module script. The gallery offers the same file as a download. |
-| GitHub Pages | Intended gallery and demo host | The project declares canonical paths for deployment. A canonical URL is not proof that a site has been deployed. |
-| GitHub Packages and versioned archives | Separate publication channels | Do not rely on a package command or release download until a published version has been verified. |
+| GitHub Pages | [Live Specimen Arc demo](https://brajesh31-dev.github.io/specimen-meridian-ui/components/specimen-arc/demo.html) | Try drag, keyboard, touch and the detail close-up. |
+| GitHub Packages | [Specimen Arc 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/specimen-arc) | Set the scope registry to GitHub Packages. It is not a publication on npmjs.com. |
+| Versioned archive | [Specimen Arc v1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-arc-v1.0.0) | Verify the published SHA-256, then install the local tarball. |
+
+```ini
+@brajesh31-dev:registry=https://npm.pkg.github.com
+```
+
+```sh
+npm install @brajesh31-dev/specimen-arc@1.0.0
+```
+
+Keep any GitHub Packages credentials out of the project; configure them in your own environment if needed.
 
 ### Minimal browser integration
 
