@@ -14,6 +14,7 @@
 - [Specimen Compare](components/specimen-compare/README.md): paired records, differences and unknowns.
 - [Archive Drawer List](components/archive-drawer-list/README.md): single- or multiple-open note disclosures.
 - [Shelf Pagination](components/shelf-pagination/README.md): native page controls and explicit item intervals.
+- [Collection Bookmark Tray](components/collection-bookmark-tray/README.md): ordered shortlists, capacity and undo.
 - [Integration](docs/INTEGRATION.md): host data and event boundaries.
 - [Architecture](docs/ARCHITECTURE.md): selection and dialog behavior.
 - [Accessibility](docs/ACCESSIBILITY.md): keyboard, touch, focus, and reduced motion.
