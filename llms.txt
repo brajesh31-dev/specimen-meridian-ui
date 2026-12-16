@@ -13,6 +13,7 @@
 - [Loan Window](components/loan-window/README.md): bounded civil-date ranges and explicit apply.
 - [Specimen Compare](components/specimen-compare/README.md): paired records, differences and unknowns.
 - [Archive Drawer List](components/archive-drawer-list/README.md): single- or multiple-open note disclosures.
+- [Shelf Pagination](components/shelf-pagination/README.md): native page controls and explicit item intervals.
 - [Integration](docs/INTEGRATION.md): host data and event boundaries.
 - [Architecture](docs/ARCHITECTURE.md): selection and dialog behavior.
 - [Accessibility](docs/ACCESSIBILITY.md): keyboard, touch, focus, and reduced motion.
