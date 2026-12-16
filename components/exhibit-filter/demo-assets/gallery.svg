@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">Colored accession tags rest in a shallow slot beside a museum material index</title>
+<defs><pattern id="grain" width="19" height="16" patternUnits="userSpaceOnUse"><path d="M2 3h1m9 6h1" stroke="#5a6451" opacity=".16"/></pattern><pattern id="linen" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M1 0v11m5-11v11" stroke="#d6d1b8" stroke-width=".7"/></pattern></defs>
+<path d="M0 0h540v720H0z" fill="#e9e8d6"/><path d="M0 0h540v720H0z" fill="url(#grain)"/><path d="M33 34h474v651H33z" fill="none" stroke="#9a9e89"/>
+<g fill="#3b5e4d" font-family="Georgia,serif"><text x="55" y="79" font-size="21" letter-spacing="4">MERIDIAN</text><text x="55" y="134" font-size="44">Exhibit Filter</text></g><path d="M55 152h430m-430 472h430" stroke="#99a38c"/>
+<g transform="translate(77 200) rotate(-5 192 105)">
+ <path d="M6 8h386v206H6z" fill="#6b7159" opacity=".21"/>
+ <path d="M0 0h386v206H0z" fill="#f7eed5" stroke="#a59c82"/><path d="M12 12h362v182H12z" fill="url(#linen)" stroke="#c5b799"/>
+ <text x="24" y="42" font-family="monospace" font-size="14" letter-spacing="1.8" fill="#5e6b56">E-02 / ACCESSION INDEX</text>
+ <path d="M24 55h338m-338 63h338m-338 60h338m-168-123v123" stroke="#9daa8d"/>
+ <g fill="#4b6656" font-family="Georgia,serif" font-size="23"><text x="34" y="90">Material</text><text x="208" y="90">Finish</text></g>
+ <g fill="#686451" font-family="monospace" font-size="13"><text x="35" y="150">PORCELAIN</text><text x="209" y="150">MATTE / GLAZED</text></g>
+</g>
+<g transform="translate(65 405) rotate(4 201 83)">
+ <path d="M6 8h407v169H6z" fill="#626c55" opacity=".22"/><rect width="407" height="169" fill="#bbc8b6" stroke="#84947f"/><rect x="11" y="11" width="385" height="147" fill="#d4dcc8" stroke="#9ba793"/>
+ <text x="24" y="39" fill="#5c6d53" font-family="monospace" font-size="13" letter-spacing="2">DRAFT CHITS</text>
+ <g transform="translate(23 67) rotate(-6)"><path d="M0 0h125l14 14v53H0z" fill="#decca2" stroke="#938061"/><circle cx="119" cy="15" r="4" fill="#ab9c7a"/><text x="9" y="42" fill="#5c4b35" font-family="monospace" font-size="13">PORCELAIN</text></g>
+ <g transform="translate(158 65) rotate(3)"><path d="M0 0h88l14 14v54H0z" fill="#c8d9c7" stroke="#83937b"/><circle cx="81" cy="15" r="4" fill="#97aa90"/><text x="9" y="43" fill="#425b4c" font-family="monospace" font-size="13">MATTE</text></g>
+ <g transform="translate(269 74) rotate(-4)"><path d="M0 0h89l14 14v48H0z" fill="#debdad" stroke="#aa8679"/><circle cx="83" cy="15" r="4" fill="#bc9787"/><text x="9" y="39" fill="#644d44" font-family="monospace" font-size="13">GLAZED</text></g>
+</g>
+<text x="55" y="653" fill="#526b54" font-family="monospace" font-size="14" letter-spacing="1.5">CURATOR DESK / FACET STUDY E-02</text>
+</svg>
