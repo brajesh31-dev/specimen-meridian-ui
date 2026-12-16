@@ -12,6 +12,7 @@ Use a verified standalone module or an install artifact once that artifact is av
 - [Use Display Fit Gauge](#use-display-fit-gauge)
 - [Use Accession Timeline](#use-accession-timeline)
 - [Use Object Detail Map](#use-object-detail-map)
+- [Use Loan Window](#use-loan-window)
 
 ## Use a standalone module
 
@@ -77,3 +78,7 @@ Pass ordered records to `<sm-accession-timeline>` through `.events`. Stable IDs 
 ## Use Object Detail Map
 
 Pass descriptive records to `<sm-object-detail-map>` through `.details` and supply a host image and alternative text only when needed. Keep positions from zero to one hundred percent. The host can restore `.selectedId`; subscribe to `objectdetailmapchange` for changed visitor selection from the index or plate. Do not put confidential records in public demo fixtures.
+
+## Use Loan Window
+
+Set `.bounds` to allowed ISO civil dates, and `.blackouts` to individual unavailable days. Use `.preview` to inspect validation but listen to `loanwindowchange` for a changed valid applied range. Never infer an external reservation from this event. When necessary, validate and save the selected date range in the host.
