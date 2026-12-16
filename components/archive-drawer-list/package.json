@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/archive-drawer-list",
+  "version": "1.0.0",
+  "description": "Open curator notes in accessible single- or multiple-drawer archive lists.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/specimen-meridian-ui.git",
+    "directory": "components/archive-drawer-list"
+  },
+  "homepage": "https://brajesh31-dev.github.io/specimen-meridian-ui/components/archive-drawer-list/demo.html",
+  "keywords": [
+    "web-components",
+    "museum",
+    "archive",
+    "disclosure",
+    "specimen-meridian"
+  ]
+}
