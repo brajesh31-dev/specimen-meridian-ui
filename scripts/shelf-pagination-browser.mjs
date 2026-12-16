@@ -11,6 +11,11 @@ async function open(options){
   const page=await(await browser.newContext(options)).newPage();
   page.on('pageerror',e=>errors.push(e.message));
   assert((await page.goto(base))?.ok());
+  if(options.permissions?.includes('clipboard-read')){
+    await page.getByRole('button',{name:'Copy Shelf Pagination install command',exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector('#shelf-install-status')?.textContent==='Install command copied.');
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),'npm install @brajesh31-dev/shelf-pagination@1.0.0');
+  }
   await page.getByRole('link',{name:'Try Shelf Pagination',exact:true}).click();
   await page.evaluate(()=>customElements.whenDefined('sm-shelf-pagination'));
   const card=page.locator('sm-shelf-pagination');
@@ -23,7 +28,7 @@ async function open(options){
 try{
   for(let i=0;;i++){try{if((await fetch(base)).ok)break;}catch(e){if(i===49)throw e;}if(i===49)throw Error('No preview server');await new Promise(r=>setTimeout(r,70));}
   browser=await chromium.launch({executablePath:process.env.MERIDIAN_CHROMIUM||undefined,args:['--no-sandbox']});
-  const d=await open({viewport:{width:1360,height:1000}});
+  const d=await open({viewport:{width:1360,height:1000},permissions:['clipboard-read','clipboard-write']});
   let s=await d.state();
   assert.deepEqual([s.page,s.start,s.end,s.total],[1,1,3,7]);
   await d.button('Next page').focus();
