@@ -143,3 +143,9 @@ h3 { margin: .16em 0 .21em; font-size: clamp(2.5rem, 5.25vw, 4.65rem); line-heig
 .study-bookmark .specimen-figure{background:#e4e7db}
 .study-bookmark .mount{background:#f1e9d4}
 .study-bookmark .catalog-number span{color:#4c5c43}
+
+.study-directory{padding:.1rem 0 .95rem}
+.study-directory ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.35rem .65rem}
+.study-directory a{display:flex;align-items:center;gap:.55rem;min-height:44px;padding:.3rem .4rem;border-bottom:1px solid var(--rule);text-decoration:none;font-size:.85rem}
+.study-directory a:hover{text-decoration:underline;text-underline-offset:.18em}
+.study-directory a span{font:700 .71rem/1.2 system-ui,sans-serif;color:var(--rust)}
