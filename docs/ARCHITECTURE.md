@@ -9,6 +9,7 @@ Specimen Meridian UI turns a short sequence of original ceramic studies into an 
 - [What the host controls](#what-the-host-controls)
 - [Extending the collection](#extending-the-collection)
 - [Exhibit Filter decision state](#exhibit-filter-decision-state)
+- [Fit gauge geometry](#fit-gauge-geometry)
 
 ## Source boundaries
 
@@ -55,3 +56,7 @@ Add a component only when it gives a visitor a distinct useful task, with a cohe
 ## Exhibit Filter decision state
 
 A facet is a labeled group of option IDs; records reference those IDs by tag. The component matches any selected option within each used facet and requires all used facets. Transient input changes update a preview snapshot so a visitor can see the impact before Apply. The record list uses the committed snapshot. Clear all clears only the preview and Cancel restores committed option IDs. No network query or host persistence occurs automatically.
+
+## Fit gauge geometry
+
+The display model compares a rectangular footprint to another rectangle. Add twice the requested per-side clearance to each dimension after applying the optional quarter turn, then subtract required dimensions from mount width and depth. Zero remaining space is accepted. Positive results on both axes evaluate geometry only; they say nothing about safe installation or object load. The draft is separate from the dimensions accepted by Apply.
