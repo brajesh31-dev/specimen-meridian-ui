@@ -1,0 +1,28 @@
+name: Bug report
+description: Report a reproducible gallery, module, or distribution problem.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include confidential collection material, credentials, or a vulnerability in this public form. Use the private route in SECURITY.md for sensitive reports."
+  - type: input
+    id: context
+    attributes:
+      label: Where did it happen?
+      description: "Give the gallery or demo route, source SHA or package version, and browser version."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Smallest reproduction
+      description: "Include viewport, input method, and the sequence used. For an install issue, identify the registry or archive without providing tokens."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed result
+      description: "Name the specimen, selected state, event, request, or focus target if useful."
+    validations:
+      required: true
