@@ -6,6 +6,12 @@ Published component entries describe verified GitHub Packages and release archiv
 
 No changes since the verified component release.
 
+## Accession Timeline 1.0.0
+
+[Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/accession-timeline) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/accession-timeline-v1.0.0) verified.
+
+- Browse ordered collection records with explicit confidence and literal date labels, including uncertain or missing dates.
+
 ## Display Fit Gauge 1.0.0
 
 [Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/display-fit-gauge) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/display-fit-gauge-v1.0.0) verified.
