@@ -21,6 +21,7 @@ Specimen Meridian studies the space between a gallery overview and a close look.
 - [🧪 Build and verify](#build-and-verify)
 - [📚 Documentation and support](#documentation-and-support)
 - [⚖️ License and artwork](#license-and-artwork)
+- [🗂️ Explore Exhibit Filter](#explore-exhibit-filter)
 
 ## Tour the first study
 
@@ -32,6 +33,12 @@ The demo pairs four forms with clear captions: a celadon knot, an ochre shell, a
 | Scan, search, or filter dozens of objects | A list or grid | Search and side-by-side comparisons are easier to orient on a stable surface. |
 | Cite a particular specimen permanently | A dedicated detail page | A local details dialog is useful in context, but it is not a durable research link. |
 | Preview a set of records without installing anything | [Demo document](components/specimen-arc/demo.html) served over HTTP | The demo owns its fixture. It does not require the gallery layout or a package registry. |
+
+## Explore Exhibit Filter
+
+[Try Exhibit Filter](https://brajesh31-dev.github.io/specimen-meridian-ui/components/exhibit-filter/demo.html) · [Read its API](components/exhibit-filter/README.md)
+
+Exhibit Filter helps people combine options across a small catalog. A porcelain or stoneware selection broadens the materials that match. Adding a finish such as matte narrows the result set. The preview count changes before the record list; **Apply filters** publishes the draft to the local result state.
 
 ## Bring your own specimens
 
