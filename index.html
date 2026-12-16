@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Specimen Meridian UI | An Interactive Field Museum</title>
-<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse an original ceramic collection, filter labeled records, and check a specimen footprint against a display mount.">
+<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse an original ceramic collection, filter its records, compare display footprints, and read an accession timeline.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f3eee1">
 <link rel="canonical" href="https://brajesh31-dev.github.io/specimen-meridian-ui/">
@@ -144,6 +144,27 @@
             <p id="fit-install-status" role="status" class="release-note"></p>
             <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/display-fit-gauge-v1.0.0">View checksummed release</a>
           </div>
+        </div>
+      </article>
+      <article class="study study-timeline" id="accession-timeline" aria-labelledby="timeline-title">
+        <figure class="specimen-figure">
+          <div class="mount"><img src="./components/accession-timeline/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="An accession record on vellum with four dated ink tabs and a selected catalogue note."></div>
+          <figcaption>ARCHIVE STUDY / ACCESSION LINE</figcaption>
+        </figure>
+        <div class="study-content">
+          <p class="catalog-number">04 <span>COLLECTION HISTORY</span></p>
+          <h3 id="timeline-title">Accession Timeline</h3>
+          <p>Read an object's catalogue history as a sequence of dated notes. Incomplete or estimated dates stay labeled as such rather than becoming exact dates.</p>
+          <dl class="traits">
+            <div><dt>Browse</dt><dd>Move through the host’s order by keyboard or native buttons.</dd></div>
+            <div><dt>Read</dt><dd>Inspect one event with its date, notes, and confidence label.</dd></div>
+            <div><dt>Keep context</dt><dd>The selected event stays clear as adjacent notes move into view.</dd></div>
+          </dl>
+          <a class="button" href="./components/accession-timeline/demo.html">Try Accession Timeline</a>
+          <nav class="study-nav" aria-label="Accession Timeline resources">
+            <a href="./components/accession-timeline/README.md">Component API</a>
+            <a href="./components/accession-timeline/index.js" download="accession-timeline.js">Download JS</a>
+          </nav>
         </div>
       </article>
     </section>
