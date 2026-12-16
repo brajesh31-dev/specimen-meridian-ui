@@ -55,7 +55,10 @@ Exhibit Filter helps people combine options across a small catalog. A porcelain 
 
 ```sh
 npm install @brajesh31-dev/specimen-arc@1.0.0
+npm install @brajesh31-dev/exhibit-filter@1.0.0
 ```
+
+[Exhibit Filter 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/exhibit-filter) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/exhibit-filter-v1.0.0).
 
 Keep any GitHub Packages credentials out of the project; configure them in your own environment if needed.
 
