@@ -15,6 +15,7 @@ Specimen Meridian UI turns a short sequence of original ceramic studies into an 
 - [Loan Window civil dates and constraints](#loan-window-civil-dates-and-constraints)
 - [Specimen Compare row states](#specimen-compare-row-states)
 - [Archive drawer disclosure state](#archive-drawer-disclosure-state)
+- [Shelf Pagination page and range state](#shelf-pagination-page-and-range-state)
 
 ## Source boundaries
 
@@ -85,3 +86,7 @@ The comparison derives row status from the two selected host records. Equal know
 ## Archive drawer disclosure state
 
 The cabinet keeps ordered stable drawer IDs separate from the labels and notes shown to visitors. Single mode resolves at most one open ID; multiple mode resolves only known IDs in drawer order. Host changes restore or normalize the open state without producing a user event. A changed user toggle shares a frozen snapshot and the affected ID.
+
+## Shelf Pagination page and range state
+
+The host supplies ordered records and a bounded page size. The component derives page count and clamps requested pages against the available list. Item positions are inclusive and one based when records exist; an empty collection has page, total, and range zero. Only changed visitor navigation emits the immutable snapshot.
