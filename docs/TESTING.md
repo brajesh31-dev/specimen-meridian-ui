@@ -13,6 +13,7 @@ Test the real component from the standalone demo, in addition to the gallery rou
 - [Exercise Accession Timeline](#exercise-accession-timeline)
 - [Exercise Object Detail Map](#exercise-object-detail-map)
 - [Exercise Loan Window](#exercise-loan-window)
+- [Exercise Specimen Compare](#exercise-specimen-compare)
 
 ## Run a local preview
 
@@ -72,3 +73,7 @@ Run `node scripts/object-detail-browser.mjs` after the site build. Activate a ca
 ## Exercise Loan Window
 
 Run `node scripts/loan-window-browser.mjs` after building. Check inclusive endpoints and an internal blackout, restoring the latest applied dates on Cancel, keyboard application, and the narrow reduced-motion touch route.
+
+## Exercise Specimen Compare
+
+Run `node scripts/specimen-compare-browser.mjs` after building. Verify that swapping changes both selected IDs together, known equal rows disappear from differences-only mode, and unknown values remain visible. Confirm that repeated records are allowed and the 390px reduced-motion touch route works.
