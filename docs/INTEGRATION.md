@@ -11,6 +11,7 @@ Use a verified standalone module or an install artifact once that artifact is av
 - [Integrate Exhibit Filter](#integrate-exhibit-filter)
 - [Use Display Fit Gauge](#use-display-fit-gauge)
 - [Use Accession Timeline](#use-accession-timeline)
+- [Use Object Detail Map](#use-object-detail-map)
 
 ## Use a standalone module
 
@@ -72,3 +73,7 @@ Set the host `.settings` property with a specimen rectangle, a mount rectangle, 
 ## Use Accession Timeline
 
 Pass ordered records to `<sm-accession-timeline>` through `.events`. Stable IDs can restore a view using `.selectedId`. An explicitly shown date label is a human record, not a machine-sortable date; supply separate ordering. Consume `accessiontimelinechange` only for a visitor’s changed selection.
+
+## Use Object Detail Map
+
+Pass descriptive records to `<sm-object-detail-map>` through `.details` and supply a host image and alternative text only when needed. Keep positions from zero to one hundred percent. The host can restore `.selectedId`; subscribe to `objectdetailmapchange` for changed visitor selection from the index or plate. Do not put confidential records in public demo fixtures.
