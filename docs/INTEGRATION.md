@@ -15,6 +15,7 @@ Use a verified standalone module or an install artifact once that artifact is av
 - [Use Loan Window](#use-loan-window)
 - [Use Specimen Compare](#use-specimen-compare)
 - [Use Archive Drawer List](#use-archive-drawer-list)
+- [Use Shelf Pagination](#use-shelf-pagination)
 
 ## Use a standalone module
 
@@ -92,3 +93,7 @@ Pass records to `<sm-specimen-compare>` through `.specimens`, with stable IDs an
 ## Use Archive Drawer List
 
 Pass stable records to `<sm-archive-drawer-list>` through `.drawers`, set `.mode` to single or multiple, and use `.openIds` for initial state. Listen for `archivedrawerchange` only for visitor toggles. Notes are literal text; keep formatting or secret handling in the host instead of injecting markup into note content.
+
+## Use Shelf Pagination
+
+Pass literal ordered records to `<sm-shelf-pagination>` through `.records`, set `.pageSize`, and restore `.page` if useful. Consume `shelfpaginationchange` after changed visitor navigation. The host should handle any persistence, external requests or data that is not included in the local record list.
