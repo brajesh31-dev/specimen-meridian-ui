@@ -12,6 +12,7 @@ The ceramic images explain the collection, but the specimen name, selected posit
 - [Read geometry without color](#read-geometry-without-color)
 - [Navigate a timeline by event name](#navigate-a-timeline-by-event-name)
 - [Read the map without spatial input](#read-the-map-without-spatial-input)
+- [Loan dates without reading the calendar plate](#loan-dates-without-reading-the-calendar-plate)
 
 ## Equivalent inputs
 
@@ -62,3 +63,7 @@ The events are native buttons in a reading order. Use arrows or Home and End whi
 ## Read the map without spatial input
 
 Reach every callout from the visible named index; precisely targeting the illustration is optional. The text uses the same name and note as the spatial marker. Active state is described by native button state and visible styling. Under reduced motion the active visual and note still update without an animated reveal.
+
+## Loan dates without reading the calendar plate
+
+The labeled Start date and End date fields work independently of the illustrated date rail. A named status reports the valid count or the constraint that makes the draft invalid. The Apply and Cancel buttons have separate purposes. The date count and error text carry information even when color or animation is unavailable.
