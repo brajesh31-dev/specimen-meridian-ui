@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Specimen Meridian UI | An Interactive Field Museum</title>
-<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse an original ceramic collection, filter its records, compare mounts, read an accession timeline, and examine details on an object map.">
+<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse original ceramics, inspect collection records, compare display mounts, and plan a local loan window.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f3eee1">
 <link rel="canonical" href="https://brajesh31-dev.github.io/specimen-meridian-ui/">
@@ -200,6 +200,27 @@
             <p id="detail-install-status" role="status" class="release-note"></p>
             <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/object-detail-map-v1.0.0">View checksummed release</a>
           </div>
+        </div>
+      </article>
+      <article class="study study-loan" id="loan-window" aria-labelledby="loan-title">
+        <figure class="specimen-figure">
+          <div class="mount"><img src="./components/loan-window/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="A paper lending slip over an indexed August date rail with two stamped blackout days."></div>
+          <figcaption>REGISTRATION STUDY / LENDING STRIP</figcaption>
+        </figure>
+        <div class="study-content">
+          <p class="catalog-number">06 <span>EXHIBIT PLANNING</span></p>
+          <h3 id="loan-title">Loan Window</h3>
+          <p>Choose start and end dates for a draft exhibit plan. See the number of calendar days and which blackout dates would prevent applying the window.</p>
+          <dl class="traits">
+            <div><dt>Choose</dt><dd>Use native date fields instead of depending on the illustrated calendar.</dd></div>
+            <div><dt>Check</dt><dd>Read the date count and blocked range in text.</dd></div>
+            <div><dt>Apply</dt><dd>Record a local plan without creating a loan or booking.</dd></div>
+          </dl>
+          <a class="button" href="./components/loan-window/demo.html">Try Loan Window</a>
+          <nav class="study-nav" aria-label="Loan Window resources">
+            <a href="./components/loan-window/README.md">Component API</a>
+            <a href="./components/loan-window/index.js" download="loan-window.js">Download JS</a>
+          </nav>
         </div>
       </article>
     </section>
