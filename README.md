@@ -71,11 +71,14 @@ Accession Timeline presents an ordered series of collection records. Dates, incl
 npm install @brajesh31-dev/specimen-arc@1.0.0
 npm install @brajesh31-dev/exhibit-filter@1.0.0
 npm install @brajesh31-dev/display-fit-gauge@1.0.0
+npm install @brajesh31-dev/accession-timeline@1.0.0
 ```
 
 [Exhibit Filter 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/exhibit-filter) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/exhibit-filter-v1.0.0).
 
 [Display Fit Gauge 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/display-fit-gauge) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/display-fit-gauge-v1.0.0).
+
+[Accession Timeline 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/accession-timeline) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/accession-timeline-v1.0.0).
 
 Keep any GitHub Packages credentials out of the project; configure them in your own environment if needed.
 
