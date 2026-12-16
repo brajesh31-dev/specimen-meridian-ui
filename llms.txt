@@ -1,0 +1,13 @@
+# Specimen Meridian UI
+
+> Browser-native specimen gallery interactions with original ceramic artwork. Runtime modules do not need the gallery's presentation layer.
+
+## Start here
+
+- [Project index](README.md): purpose, component demos, and local development.
+- [Specimen Arc](components/specimen-arc/README.md): props, events, installation and examples.
+- [Integration](docs/INTEGRATION.md): host data and event boundaries.
+- [Architecture](docs/ARCHITECTURE.md): selection and dialog behavior.
+- [Accessibility](docs/ACCESSIBILITY.md): keyboard, touch, focus, and reduced motion.
+- [Testing](docs/TESTING.md): checks to reproduce locally.
+- [Release verification](docs/RELEASE.md): exact source, Pages, GitHub Packages and archives.
