@@ -14,6 +14,7 @@ Specimen Meridian UI turns a short sequence of original ceramic studies into an 
 - [Object Detail Map shared selection](#object-detail-map-shared-selection)
 - [Loan Window civil dates and constraints](#loan-window-civil-dates-and-constraints)
 - [Specimen Compare row states](#specimen-compare-row-states)
+- [Archive drawer disclosure state](#archive-drawer-disclosure-state)
 
 ## Source boundaries
 
@@ -80,3 +81,7 @@ Treat the inputs as ISO civil dates, not local-time instants. Compare normalized
 ## Specimen Compare row states
 
 The comparison derives row status from the two selected host records. Equal known values produce a same row, distinct known values a different row, and an absent value an unknown row. Filtering hides known equal rows only. It never treats unknowns as equal or estimates a missing trait. Selection and filter changes emit one immutable snapshot.
+
+## Archive drawer disclosure state
+
+The cabinet keeps ordered stable drawer IDs separate from the labels and notes shown to visitors. Single mode resolves at most one open ID; multiple mode resolves only known IDs in drawer order. Host changes restore or normalize the open state without producing a user event. A changed user toggle shares a frozen snapshot and the affected ID.
