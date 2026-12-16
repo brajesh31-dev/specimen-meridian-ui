@@ -119,25 +119,25 @@ npm install @brajesh31-dev/loan-window@1.0.0
 npm install @brajesh31-dev/specimen-compare@1.0.0
 npm install @brajesh31-dev/archive-drawer-list@1.0.0
 npm install @brajesh31-dev/shelf-pagination@1.0.0
+npm install @brajesh31-dev/collection-bookmark-tray@1.0.0
 ```
 
-[Exhibit Filter 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/exhibit-filter) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/exhibit-filter-v1.0.0).
+### Verified distributions
 
-[Display Fit Gauge 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/display-fit-gauge) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/display-fit-gauge-v1.0.0).
+| Component | GitHub package | Versioned archive |
+| --- | --- | --- |
+| Specimen Arc | [Package 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/specimen-arc) | [Archive and checksum](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-arc-v1.0.0) |
+| Exhibit Filter | [Package 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/exhibit-filter) | [Archive and checksum](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/exhibit-filter-v1.0.0) |
+| Display Fit Gauge | [Package 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/display-fit-gauge) | [Archive and checksum](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/display-fit-gauge-v1.0.0) |
+| Accession Timeline | [Package 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/accession-timeline) | [Archive and checksum](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/accession-timeline-v1.0.0) |
+| Object Detail Map | [Package 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/object-detail-map) | [Archive and checksum](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/object-detail-map-v1.0.0) |
+| Loan Window | [Package 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/loan-window) | [Archive and checksum](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/loan-window-v1.0.0) |
+| Specimen Compare | [Package 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/specimen-compare) | [Archive and checksum](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-compare-v1.0.0) |
+| Archive Drawer List | [Package 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/archive-drawer-list) | [Archive and checksum](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/archive-drawer-list-v1.0.0) |
+| Shelf Pagination | [Package 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/shelf-pagination) | [Archive and checksum](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/shelf-pagination-v1.0.0) |
+| Collection Bookmark Tray | [Package 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/collection-bookmark-tray) | [Archive and checksum](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/collection-bookmark-tray-v1.0.0) |
 
-[Accession Timeline 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/accession-timeline) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/accession-timeline-v1.0.0).
-
-[Object Detail Map 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/object-detail-map) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/object-detail-map-v1.0.0).
-
-[Loan Window 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/loan-window) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/loan-window-v1.0.0).
-
-[Specimen Compare 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/specimen-compare) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-compare-v1.0.0).
-
-[Archive Drawer List 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/archive-drawer-list) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/archive-drawer-list-v1.0.0).
-
-[Shelf Pagination 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/shelf-pagination) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/shelf-pagination-v1.0.0).
-
-Keep any GitHub Packages credentials out of the project; configure them in your own environment if needed.
+These are GitHub Packages, not public npm registry releases. Keep any GitHub Packages credentials out of the project. To create a new collection from the same source layout, use **Use this template** on the [repository](https://github.com/brajesh31-dev/specimen-meridian-ui) and follow the [starter guide](TEMPLATE.md). For an immutable snapshot, look for the starter ZIP in [GitHub Releases](https://github.com/brajesh31-dev/specimen-meridian-ui/releases).
 
 ### Minimal browser integration
 
