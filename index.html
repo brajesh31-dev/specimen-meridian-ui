@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Specimen Meridian UI | An Interactive Field Museum</title>
-<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse original ceramics, inspect collection records, compare specimen characteristics, and plan an exhibition.">
+<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse original ceramics, compare specimen records, plan an exhibition, and open curator notes in an archive drawer.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f3eee1">
 <link rel="canonical" href="https://brajesh31-dev.github.io/specimen-meridian-ui/">
@@ -256,6 +256,27 @@
             <p id="compare-install-status" role="status" class="release-note"></p>
             <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-compare-v1.0.0">View checksummed release</a>
           </div>
+        </div>
+      </article>
+      <article class="study study-drawers" id="archive-drawer-list" aria-labelledby="drawer-title">
+        <figure class="specimen-figure">
+          <div class="mount"><img src="./components/archive-drawer-list/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="A light archival cabinet with stamped drawer tabs and one unfolded paper note."></div>
+          <figcaption>CABINET STUDY / DRAWER FRONT</figcaption>
+        </figure>
+        <div class="study-content">
+          <p class="catalog-number">08 <span>CURATOR NOTES</span></p>
+          <h3 id="drawer-title">Archive Drawer List</h3>
+          <p>Open a named drawer to read its curator notes. Hosts can keep the cabinet single-open or let visitors read several drawers together.</p>
+          <dl class="traits">
+            <div><dt>Open</dt><dd>Activate a labeled drawer with touch, a mouse, or a keyboard.</dd></div>
+            <div><dt>Read</dt><dd>Open notes are clearly associated with their drawer labels.</dd></div>
+            <div><dt>Restore</dt><dd>Set stable drawer IDs in the host to bring back a reading state.</dd></div>
+          </dl>
+          <a class="button" href="./components/archive-drawer-list/demo.html">Try Archive Drawer List</a>
+          <nav class="study-nav" aria-label="Archive Drawer List resources">
+            <a href="./components/archive-drawer-list/README.md">Component API</a>
+            <a href="./components/archive-drawer-list/index.js" download="archive-drawer-list.js">Download JS</a>
+          </nav>
         </div>
       </article>
     </section>
