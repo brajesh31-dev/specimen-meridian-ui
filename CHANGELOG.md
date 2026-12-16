@@ -6,6 +6,12 @@ Published component entries describe verified GitHub Packages and release archiv
 
 No changes since the verified component release.
 
+## Collection Bookmark Tray 1.0.0
+
+[Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/collection-bookmark-tray) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/collection-bookmark-tray-v1.0.0) verified.
+
+- Keep an ordered shortlist with a bounded capacity and clear undo using keyboard or touch.
+
 ## Shelf Pagination 1.0.0
 
 [Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/shelf-pagination) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/shelf-pagination-v1.0.0) verified.
