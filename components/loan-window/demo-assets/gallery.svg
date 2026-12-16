@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">A paper lending slip over an indexed August date rail with two stamped blackout days</title>
+<defs><pattern id="grain" width="19" height="17" patternUnits="userSpaceOnUse"><path d="M2 9h2m10 4h1" stroke="#827961" opacity=".2"/></pattern><pattern id="day-ticks" width="12" height="18" patternUnits="userSpaceOnUse"><path d="M0 1v16" stroke="#84997e" stroke-width=".9"/></pattern></defs>
+<path d="M0 0h540v720H0z" fill="#eae7d3"/><path d="M0 0h540v720H0z" fill="url(#grain)"/><path d="M33 34h474v651H33z" fill="none" stroke="#a5a58b"/>
+<g fill="#435f50" font-family="Georgia,serif"><text x="55" y="79" font-size="21" letter-spacing="4">MERIDIAN</text><text x="55" y="134" font-size="44">Loan Window</text></g><path d="M55 152h430m-430 472h430" stroke="#a3a68c"/>
+<g transform="translate(89 191) rotate(-5 180 130)">
+ <path d="M7 9h359v247H7z" fill="#6d6b54" opacity=".2"/><path d="M0 0h359v247H0z" fill="#f9efd5" stroke="#ac9c82"/><path d="M12 12h335v223H12z" fill="none" stroke="#d5c3a2"/>
+ <text x="22" y="40" font-family="monospace" font-size="13" letter-spacing="2" fill="#6a6d54">L-06 / LENDING DESK</text>
+ <text x="22" y="90" font-family="Georgia,serif" font-size="39" fill="#466553">August 2026</text>
+ <path d="M22 113h315m-315 62h315m-157-62v62" stroke="#a7ad91"/>
+ <g font-family="monospace" font-size="14" fill="#536d55"><text x="33" y="138">START</text><text x="201" y="138">END</text><text x="33" y="163">04 AUG</text><text x="201" y="163">07 AUG</text></g>
+ <text x="22" y="211" font-family="monospace" font-size="14" fill="#775c49">4 DAYS / INCLUSIVE</text>
+</g>
+<g transform="translate(63 430) rotate(3 205 74)">
+ <path d="M7 9h414v146H7z" fill="#6b715b" opacity=".22"/><path d="M0 0h414v146H0z" fill="#d6dfcb" stroke="#9da992"/>
+ <text x="19" y="32" font-family="monospace" font-size="13" fill="#526f5a" letter-spacing="1.5">01–31 AUG / DATE RAIL</text>
+ <path d="M20 55h374v51H20z" fill="#f2ecd6" stroke="#9da992"/><path d="M21 66h373v28H21z" fill="url(#day-ticks)"/>
+ <path d="M57 62h48v37H57z" fill="#9bb69d" stroke="#617f67"/>
+ <g stroke="#9a5d51" stroke-width="2"><path d="M173 59v45m-5-34 10-10m-10 0 10 10m128-11v45m-5-34 10-10m-10 0 10 10"/></g>
+ <g fill="#5e745c" font-family="monospace" font-size="12"><text x="20" y="124">01 AUG</text><text x="394" y="124" text-anchor="end">31 AUG</text></g>
+</g>
+<text x="55" y="653" fill="#59705b" font-family="monospace" font-size="14" letter-spacing="1.5">LOCAL DATE PLAN / LENDING L-06</text>
+</svg>
