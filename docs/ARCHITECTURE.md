@@ -13,6 +13,7 @@ Specimen Meridian UI turns a short sequence of original ceramic studies into an 
 - [Accession Timeline ordering](#accession-timeline-ordering)
 - [Object Detail Map shared selection](#object-detail-map-shared-selection)
 - [Loan Window civil dates and constraints](#loan-window-civil-dates-and-constraints)
+- [Specimen Compare row states](#specimen-compare-row-states)
 
 ## Source boundaries
 
@@ -75,3 +76,7 @@ Both the normalized spatial markers and the separate native index select the sam
 ## Loan Window civil dates and constraints
 
 Treat the inputs as ISO civil dates, not local-time instants. Compare normalized day positions, count both endpoints, and check the full interval for host-supplied blackout dates. Invalid drafts leave the applied snapshot alone. The explicit Apply confirms only an in-memory planning state; use host-side rules for real scheduling.
+
+## Specimen Compare row states
+
+The comparison derives row status from the two selected host records. Equal known values produce a same row, distinct known values a different row, and an absent value an unknown row. Filtering hides known equal rows only. It never treats unknowns as equal or estimates a missing trait. Selection and filter changes emit one immutable snapshot.
