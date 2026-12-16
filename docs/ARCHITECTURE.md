@@ -11,6 +11,7 @@ Specimen Meridian UI turns a short sequence of original ceramic studies into an 
 - [Exhibit Filter decision state](#exhibit-filter-decision-state)
 - [Fit gauge geometry](#fit-gauge-geometry)
 - [Accession Timeline ordering](#accession-timeline-ordering)
+- [Object Detail Map shared selection](#object-detail-map-shared-selection)
 
 ## Source boundaries
 
@@ -65,3 +66,7 @@ The display model compares a rectangular footprint to another rectangle. Add twi
 ## Accession Timeline ordering
 
 Sort event records by the host’s explicit numeric order and preserve input position for ties. Keep date labels literal; an unknown date or a range is not parsed into an invented instant. A changed selection emits one immutable event. The selected note is a view of the supplied record and makes no independent assurance about provenance.
+
+## Object Detail Map shared selection
+
+Both the normalized spatial markers and the separate native index select the same stable ID. They derive the named note and status from that record. Position x/y belongs to the image coordinate space and is not a focus index. The display can change layout without changing the selected record or manufacturing a new event.
