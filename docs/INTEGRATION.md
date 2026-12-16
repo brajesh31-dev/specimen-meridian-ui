@@ -16,6 +16,7 @@ Use a verified standalone module or an install artifact once that artifact is av
 - [Use Specimen Compare](#use-specimen-compare)
 - [Use Archive Drawer List](#use-archive-drawer-list)
 - [Use Shelf Pagination](#use-shelf-pagination)
+- [Use Collection Bookmark Tray](#use-collection-bookmark-tray)
 
 ## Use a standalone module
 
@@ -97,3 +98,7 @@ Pass stable records to `<sm-archive-drawer-list>` through `.drawers`, set `.mode
 ## Use Shelf Pagination
 
 Pass literal ordered records to `<sm-shelf-pagination>` through `.records`, set `.pageSize`, and restore `.page` if useful. Consume `shelfpaginationchange` after changed visitor navigation. The host should handle any persistence, external requests or data that is not included in the local record list.
+
+## Use Collection Bookmark Tray
+
+Pass stable records through `.records`, set an optional `.capacity`, and restore selected IDs with `.selectedIds` if the host supports persistence. Listen to `collectionbookmarkchange` for changes made by the visitor, not for storage or account synchronization. Keep a separate store for saved preferences if you need one.
