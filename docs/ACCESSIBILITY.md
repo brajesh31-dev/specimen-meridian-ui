@@ -8,6 +8,7 @@ The ceramic images explain the collection, but the specimen name, selected posit
 - [Detail dialog and focus](#detail-dialog-and-focus)
 - [Motion, layout, and content](#motion-layout-and-content)
 - [Check the final context](#check-the-final-context)
+- [Keyboard-friendly exhibit filtering](#keyboard-friendly-exhibit-filtering)
 
 ## Equivalent inputs
 
@@ -42,3 +43,7 @@ Choose image alternative text for what matters in the interaction. For example, 
 4. Run a manual pass in a named screen reader and browser combination before claiming that combination. Record spoken names, focus order, and whether details announce only as intended.
 
 Automated assertions and emulated touch do not prove real device or screen reader behavior. Record the exact checks you performed using [Testing](TESTING.md).
+
+## Keyboard-friendly exhibit filtering
+
+Native fieldsets identify the Material and Finish groups; each option is a named checkbox. Use Tab and Space to move and toggle. The preview count is separate from committed results. The applied result and empty state are labeled in text, not only by the art or colored chits. Clear all changes the draft; Apply is a separate button. With reduced motion, the same controls and result state remain available.
