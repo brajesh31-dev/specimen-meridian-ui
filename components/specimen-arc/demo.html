@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Specimen Arc · Specimen Meridian UI</title><meta name="description" content="A curved gallery of four original ceramic glaze studies."><style>
+*{box-sizing:border-box}body{margin:0;background:#f2efe1;color:#354c40;font:1rem/1.55 system-ui,sans-serif}main{width:min(70rem,calc(100% - 2rem));margin:2rem auto 3rem}.kicker{font:700 .75rem monospace;letter-spacing:.16em;color:#805b45;text-transform:uppercase}h1{font:500 clamp(2.5rem,8vw,4.95rem)/1 Georgia,serif;margin:.3em 0 .25em;letter-spacing:-.045em}header{border-bottom:1px solid #a2aa95;margin-bottom:1rem;padding-bottom:.6rem}p{max-width:59ch}a{color:#3f6657}footer{border-top:1px solid #a2aa95;margin-top:1.1rem;padding-top:.7rem;overflow-wrap:anywhere}@media(max-width:660px){main{margin-top:1rem}}
+</style></head><body><main><header><a href="../../index.html">Specimen Meridian gallery</a><p class="kicker">Field museum / 01 · Ceramic studies</p><h1>Specimen Arc</h1><p>Slide the shallow filmstrip to inspect four original kiln bodies. Open a specimen for a still close-up and its material notes.</p></header><sm-specimen-arc></sm-specimen-arc>
+<footer><a href="https://github.com/brajesh31-dev/specimen-meridian-ui/tree/main/components/specimen-arc">Component source and install documentation</a> · <a href="./index.js" download>Download standalone browser module</a></footer></main><script type="module">
+import './index.js';
+const src=key=>new URL('./demo-assets/'+key+'.webp',import.meta.url).href;
+document.querySelector('sm-specimen-arc').specimens=[
+ {id:'celadon',title:'Celadon knot',description:'Jade slip and pooled glaze on a folded ceramic knot.',image:src('celadon'),alt:'A sea-green ceramic knot with pale lines of glaze.',tint:'jade'},
+ {id:'ochre',title:'Ochre shell',description:'Iron wash settles into a set of flutes cut into the clay.',image:src('ochre'),alt:'A rust and apricot fluted ceramic shell.',tint:'ochre'},
+ {id:'cobalt',title:'Cobalt loop',description:'An ultramarine glaze follows an orbital ridge.',image:src('cobalt'),alt:'A blue ceramic loop with light, glassy ridges.',tint:'cobalt'},
+ {id:'chalk',title:'Chalk cairn',description:'A folded clay body bears a bone-coloured slip.',image:src('chalk'),alt:'A pale ceramic form with two rough folded lobes.',tint:'chalk'}
+];
+</script></body></html>
