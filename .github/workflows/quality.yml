@@ -39,3 +39,5 @@ jobs:
       - run: npm pack --dry-run ./components/archive-drawer-list
       - run: node scripts/shelf-pagination-browser.mjs
       - run: npm pack --dry-run ./components/shelf-pagination
+      - run: node scripts/bookmark-tray-browser.mjs
+      - run: npm pack --dry-run ./components/collection-bookmark-tray
