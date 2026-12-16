@@ -31,3 +31,5 @@ jobs:
       - run: npm pack --dry-run ./components/accession-timeline
       - run: node scripts/object-detail-browser.mjs
       - run: npm pack --dry-run ./components/object-detail-map
+      - run: node scripts/loan-window-browser.mjs
+      - run: npm pack --dry-run ./components/loan-window
