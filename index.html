@@ -29,7 +29,7 @@
     </a>
     <p class="edition">THE INTERACTIVE FIELD MUSEUM<br><span>STUDIES IN MATERIAL, FORM &amp; LIGHT</span></p>
     <nav class="main-nav" aria-label="Project navigation">
-      <a href="#specimen-arc">Study 01</a>
+      <a href="#collection-title">Studies</a>
       <a href="./README.md">Guide</a>
       <a href="https://github.com/brajesh31-dev/specimen-meridian-ui">Source
         <svg class="link-icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false" width="14" height="14"><path d="m4 12 8-8M6 4h6v6" stroke="currentColor" fill="none"/></svg>
@@ -54,8 +54,22 @@
     <section class="collection" aria-labelledby="collection-title">
       <header class="section-head">
         <h2 id="collection-title">The collection</h2>
-        <p>STUDY 01 <span></span> COMPONENT &amp; DEMO</p>
+        <p>10 STUDIES <span></span> STANDALONE COMPONENTS</p>
       </header>
+      <nav class="study-directory" aria-label="Browse all ten studies">
+        <ol>
+          <li><a href="#specimen-arc"><span aria-hidden="true">01</span> Specimen Arc</a></li>
+          <li><a href="#exhibit-filter"><span aria-hidden="true">02</span> Exhibit Filter</a></li>
+          <li><a href="#display-fit-gauge"><span aria-hidden="true">03</span> Display Fit Gauge</a></li>
+          <li><a href="#accession-timeline"><span aria-hidden="true">04</span> Accession Timeline</a></li>
+          <li><a href="#object-detail-map"><span aria-hidden="true">05</span> Object Detail Map</a></li>
+          <li><a href="#loan-window"><span aria-hidden="true">06</span> Loan Window</a></li>
+          <li><a href="#specimen-compare"><span aria-hidden="true">07</span> Specimen Compare</a></li>
+          <li><a href="#archive-drawer-list"><span aria-hidden="true">08</span> Archive Drawer List</a></li>
+          <li><a href="#shelf-pagination"><span aria-hidden="true">09</span> Shelf Pagination</a></li>
+          <li><a href="#collection-bookmark-tray"><span aria-hidden="true">10</span> Collection Bookmark Tray</a></li>
+        </ol>
+      </nav>
       <article class="study" id="specimen-arc" aria-labelledby="arc-title">
         <figure class="specimen-figure">
           <div class="mount">
@@ -333,6 +347,13 @@
             <a href="./components/collection-bookmark-tray/README.md">Component API</a>
             <a href="./components/collection-bookmark-tray/index.js" download="collection-bookmark-tray.js">Download JS</a>
           </nav>
+          <div class="release-install" aria-label="Collection Bookmark Tray installation">
+            <p class="folio-label">GITHUB PACKAGES / 1.0.0</p>
+            <code id="bookmark-install" tabindex="0">npm install @brajesh31-dev/collection-bookmark-tray@1.0.0</code>
+            <button type="button" data-install-copy="bookmark-install" hidden>Copy Collection Bookmark Tray install command</button>
+            <p id="bookmark-install-status" role="status" class="release-note"></p>
+            <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/collection-bookmark-tray-v1.0.0">View checksummed release</a>
+          </div>
         </div>
       </article>
     </section>
