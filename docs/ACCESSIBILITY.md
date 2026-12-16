@@ -10,6 +10,7 @@ The ceramic images explain the collection, but the specimen name, selected posit
 - [Check the final context](#check-the-final-context)
 - [Keyboard-friendly exhibit filtering](#keyboard-friendly-exhibit-filtering)
 - [Read geometry without color](#read-geometry-without-color)
+- [Navigate a timeline by event name](#navigate-a-timeline-by-event-name)
 
 ## Equivalent inputs
 
@@ -52,3 +53,7 @@ Native fieldsets identify the Material and Finish groups; each option is a named
 ## Read geometry without color
 
 Native numeric inputs state the dimension and unit. The turn control updates a text comparison and diagram together. Use the numeric remainder or the stated fit result instead of relying on the outline color. Keyboard and touch can use the same turn, Apply, and Cancel controls, and reduced motion still shows the full geometry.
+
+## Navigate a timeline by event name
+
+The events are native buttons in a reading order. Use arrows or Home and End while one event is focused, or use Previous and Next. The selected event and its full date label are available in text and the detail region. Under reduced motion the note still updates without a slide animation.
