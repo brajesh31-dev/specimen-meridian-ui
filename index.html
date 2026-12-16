@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Specimen Meridian UI | An Interactive Field Museum</title>
-<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse an original ceramic collection and narrow a labeled exhibit index.">
+<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse an original ceramic collection, filter labeled records, and check a specimen footprint against a display mount.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f3eee1">
 <link rel="canonical" href="https://brajesh31-dev.github.io/specimen-meridian-ui/">
@@ -116,6 +116,27 @@
             <p id="filter-install-status" role="status" class="release-note"></p>
             <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/exhibit-filter-v1.0.0">View checksummed release</a>
           </div>
+        </div>
+      </article>
+      <article class="study study-fit" id="display-fit-gauge" aria-labelledby="fit-title">
+        <figure class="specimen-figure">
+          <div class="mount"><img src="./components/display-fit-gauge/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="A muted ceramic footprint and drafting calipers on a parchment mount-fit tray."></div>
+          <figcaption>MOUNTING STUDY / CALIPER TRAY</figcaption>
+        </figure>
+        <div class="study-content">
+          <p class="catalog-number">03 <span>DISPLAY PLANNING</span></p>
+          <h3 id="fit-title">Display Fit Gauge</h3>
+          <p>Compare a specimen's footprint against a display mount. Turn it a quarter turn to see whether the same clearance can fit a different orientation.</p>
+          <dl class="traits">
+            <div><dt>Measure</dt><dd>Enter footprint, mount, and clearance values in millimeters.</dd></div>
+            <div><dt>Compare</dt><dd>Read remaining space and overhang by dimension.</dd></div>
+            <div><dt>Apply</dt><dd>Save the dimensions you intend to use without committing a draft early.</dd></div>
+          </dl>
+          <a class="button" href="./components/display-fit-gauge/demo.html">Try Display Fit Gauge</a>
+          <nav class="study-nav" aria-label="Display Fit Gauge resources">
+            <a href="./components/display-fit-gauge/README.md">Component API</a>
+            <a href="./components/display-fit-gauge/index.js" download="display-fit-gauge.js">Download JS</a>
+          </nav>
         </div>
       </article>
     </section>
