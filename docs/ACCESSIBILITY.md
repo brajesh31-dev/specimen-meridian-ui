@@ -14,6 +14,7 @@ The ceramic images explain the collection, but the specimen name, selected posit
 - [Read the map without spatial input](#read-the-map-without-spatial-input)
 - [Loan dates without reading the calendar plate](#loan-dates-without-reading-the-calendar-plate)
 - [Compare specimens with a labeled table](#compare-specimens-with-a-labeled-table)
+- [Reach every drawer by keyboard](#reach-every-drawer-by-keyboard)
 
 ## Equivalent inputs
 
@@ -72,3 +73,7 @@ The labeled Start date and End date fields work independently of the illustrated
 ## Compare specimens with a labeled table
 
 Choose either record through a labeled native select, then read the Specimen characteristics table. The caption and row labels make the comparison understandable without the artwork. The differences-only checkbox keeps unknown rows available. Swap is a separate action that remains focusable. Reduced motion changes the selected tiles without a transition.
+
+## Reach every drawer by keyboard
+
+Each drawer uses a named native button and exposes its expanded state and the controlled panel. Tab goes among the buttons, and Space or Enter toggles a drawer. Opening text does not require interpreting the folded paper art. Reduced motion keeps the same expanded state and readable panel without the reveal.
