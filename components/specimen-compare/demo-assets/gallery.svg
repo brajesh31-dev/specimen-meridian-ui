@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">Two original porcelain silhouettes in paired specimen trays with a measurement rule</title>
+<defs><pattern id="grain" width="19" height="17" patternUnits="userSpaceOnUse"><path d="M2 9h2m10 4h1" stroke="#827961" opacity=".2"/></pattern><pattern id="ruler" width="13" height="15" patternUnits="userSpaceOnUse"><path d="M0 0v15m7-15v7" stroke="#8f9b7e" stroke-width=".7"/></pattern></defs>
+<path d="M0 0h540v720H0z" fill="#e9e7d5"/><path d="M0 0h540v720H0z" fill="url(#grain)"/><path d="M33 34h474v651H33z" fill="none" stroke="#a5a58b"/>
+<g fill="#435f50" font-family="Georgia,serif"><text x="55" y="79" font-size="21" letter-spacing="4">MERIDIAN</text><text x="55" y="134" font-size="43">Specimen Compare</text></g><path d="M55 152h430m-430 472h430" stroke="#a3a68c"/>
+<g transform="translate(61 202) rotate(-3 205 171)">
+ <rect x="7" y="9" width="414" height="333" fill="#666952" opacity=".2"/><rect width="414" height="333" fill="#e8ead8" stroke="#9da68d"/>
+ <rect x="11" y="12" width="191" height="253" fill="#dce7d5" stroke="#a7b4a0"/><rect x="212" y="12" width="191" height="253" fill="#eee0c7" stroke="#b3aa91"/>
+ <path d="M25 27h163v221H25zM226 27h163v221H226z" fill="none" stroke="#b2b49b"/>
+ <text x="34" y="57" font-family="monospace" font-size="13" fill="#556e59">01 / MIST CUP</text><text x="235" y="57" font-family="monospace" font-size="13" fill="#785e49">02 / REED DISH</text>
+ <path d="M51 106h106l-13 83q-7 18-39 21-36-1-44-21z" fill="#e9efd9" stroke="#799783" stroke-width="2"/>
+ <path d="M153 125q30-10 29 7-1 17-33 27" fill="none" stroke="#7d9a86" stroke-width="5"/>
+ <ellipse cx="104" cy="107" rx="53" ry="11" fill="#f5efd8" stroke="#799783" stroke-width="2"/>
+ <path d="M62 164q39 12 85-1m-81 15q34 13 75-1m-66 16q24 10 58-1" fill="none" stroke="#a3bda5"/>
+ <path d="M239 152q11 43 45 53h48q34-11 43-53" fill="#cfac8a" stroke="#9c745b" stroke-width="2"/>
+ <ellipse cx="307" cy="152" rx="68" ry="18" fill="#e6c6a5" stroke="#9c745b" stroke-width="2"/>
+ <ellipse cx="307" cy="153" rx="49" ry="10" fill="none" stroke="#b3886a"/>
+ <path d="M292 153l13-5m-5 8 13-6m-6 8 13-5" stroke="#739380" stroke-width="1.4"/>
+ <path d="M32 232h149m-149-8v9m149-9v9m52-1h149m-149-8v9m149-9v9" stroke="#9aa383"/>
+ <path d="M22 281h370v20H22z" fill="url(#ruler)"/><path d="M22 300h370" stroke="#9aa383"/>
+ <text x="33" y="320" fill="#65755e" font-family="monospace" font-size="13" letter-spacing="2">PAIR OF STUDY TRAYS / C-07</text>
+</g>
+<text x="55" y="653" fill="#57705d" font-family="monospace" font-size="14" letter-spacing="1.5">CHARACTERISTICS / SIDE BY SIDE</text>
+</svg>
