@@ -6,6 +6,12 @@ Published component entries describe verified GitHub Packages and release archiv
 
 No changes since the verified component release.
 
+## Specimen Compare 1.0.0
+
+[Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/specimen-compare) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-compare-v1.0.0) verified.
+
+- Compare two specimen records, swap them, and hide known equal rows without removing unknown fields.
+
 ## Loan Window 1.0.0
 
 [Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/loan-window) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/loan-window-v1.0.0) verified.
