@@ -12,6 +12,7 @@ Specimen Meridian UI turns a short sequence of original ceramic studies into an 
 - [Fit gauge geometry](#fit-gauge-geometry)
 - [Accession Timeline ordering](#accession-timeline-ordering)
 - [Object Detail Map shared selection](#object-detail-map-shared-selection)
+- [Loan Window civil dates and constraints](#loan-window-civil-dates-and-constraints)
 
 ## Source boundaries
 
@@ -70,3 +71,7 @@ Sort event records by the host’s explicit numeric order and preserve input pos
 ## Object Detail Map shared selection
 
 Both the normalized spatial markers and the separate native index select the same stable ID. They derive the named note and status from that record. Position x/y belongs to the image coordinate space and is not a focus index. The display can change layout without changing the selected record or manufacturing a new event.
+
+## Loan Window civil dates and constraints
+
+Treat the inputs as ISO civil dates, not local-time instants. Compare normalized day positions, count both endpoints, and check the full interval for host-supplied blackout dates. Invalid drafts leave the applied snapshot alone. The explicit Apply confirms only an in-memory planning state; use host-side rules for real scheduling.
