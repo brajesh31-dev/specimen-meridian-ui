@@ -106,3 +106,8 @@ h3 { margin: .16em 0 .21em; font-size: clamp(2.5rem, 5.25vw, 4.65rem); line-heig
 .release-install button{min-height:44px;width:fit-content;border:1px solid var(--rule);padding:.42rem .65rem;background:#f5efe0;color:var(--ink);font:inherit;cursor:pointer}
 .release-install .folio-label,.release-install p{margin:0}
 .release-install [role=status]:empty{display:none}
+
+.study + .study{margin-block-start:1.2rem}
+.study-filter .specimen-figure{background:#e4e8de}
+.study-filter .mount{background:#f4ecd9}
+.study-filter .catalog-number span{color:#344b49}
