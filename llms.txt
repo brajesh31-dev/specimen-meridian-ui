@@ -11,6 +11,7 @@
 - [Accession Timeline](components/accession-timeline/README.md): ordered events, date labels, and detail view.
 - [Object Detail Map](components/object-detail-map/README.md): spatial callouts and equivalent named index.
 - [Loan Window](components/loan-window/README.md): bounded civil-date ranges and explicit apply.
+- [Specimen Compare](components/specimen-compare/README.md): paired records, differences and unknowns.
 - [Integration](docs/INTEGRATION.md): host data and event boundaries.
 - [Architecture](docs/ARCHITECTURE.md): selection and dialog behavior.
 - [Accessibility](docs/ACCESSIBILITY.md): keyboard, touch, focus, and reduced motion.
