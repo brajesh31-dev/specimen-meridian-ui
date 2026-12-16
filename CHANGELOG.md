@@ -6,6 +6,12 @@ Published component entries describe verified GitHub Packages and release archiv
 
 No changes since the verified component release.
 
+## Loan Window 1.0.0
+
+[Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/loan-window) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/loan-window-v1.0.0) verified.
+
+- Validate inclusive civil dates against bounds and blackouts, then apply a local plan without making a booking.
+
 ## Object Detail Map 1.0.0
 
 [Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/object-detail-map) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/object-detail-map-v1.0.0) verified.
