@@ -27,3 +27,5 @@ jobs:
       - run: npm pack --dry-run ./components/exhibit-filter
       - run: node scripts/display-fit-browser.mjs
       - run: npm pack --dry-run ./components/display-fit-gauge
+      - run: node scripts/accession-timeline-browser.mjs
+      - run: npm pack --dry-run ./components/accession-timeline
