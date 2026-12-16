@@ -1,2 +1,160 @@
-# specimen-meridian-ui
-Curved, keyboard-accessible ceramic specimen galleries and independent browser-native components.
+<div align="center">
+
+# Specimen Meridian UI
+
+**An interactive field museum for the browser.** Browse a short collection, settle on an object, and open its label without losing your place.
+
+[Gallery source](index.html) · [Try Specimen Arc](components/specimen-arc/demo.html) · [Component API](components/specimen-arc/README.md)
+
+<img src="art/collection-plate.svg" width="900" alt="An indigo ceramic halo, a jade knot, and a rust shell displayed as three firing studies">
+
+</div>
+
+Specimen Meridian studies the space between a gallery overview and a close look. Its opening component, **Specimen Arc**, turns four fictional kiln studies into a browsable strip. The ceramic artwork is original to the project. The component accepts plain records so the same interaction can work for a different collection without importing the museum’s layout or imagery.
+
+## Contents
+
+- [🏺 Tour the first study](#tour-the-first-study)
+- [📦 Bring your own specimens](#bring-your-own-specimens)
+- [⌨️ Input and accessibility](#input-and-accessibility)
+- [🧭 Architecture](#architecture)
+- [🧪 Build and verify](#build-and-verify)
+- [📚 Documentation and support](#documentation-and-support)
+- [⚖️ License and artwork](#license-and-artwork)
+
+## Tour the first study
+
+The demo pairs four forms with clear captions: a celadon knot, an ochre shell, a cobalt ring, and a chalk form. Bring one into the center of the strip and open its specimen details. Close the details to resume browsing the same collection.
+
+| Goal | Use | Why |
+| --- | --- | --- |
+| Browse and examine a small, intentional set | Specimen Arc | A centered object and its neighbors keep the collection legible as a sequence. |
+| Scan, search, or filter dozens of objects | A list or grid | Search and side-by-side comparisons are easier to orient on a stable surface. |
+| Cite a particular specimen permanently | A dedicated detail page | A local details dialog is useful in context, but it is not a durable research link. |
+| Preview a set of records without installing anything | [Demo document](components/specimen-arc/demo.html) served over HTTP | The demo owns its fixture. It does not require the gallery layout or a package registry. |
+
+## Bring your own specimens
+
+| Route | Status | How to use it |
+| --- | --- | --- |
+| Standalone JavaScript | Available in this source tree | Copy [the module](components/specimen-arc/index.js) as `specimen-arc.js` and load it with a module script. The gallery offers the same file as a download. |
+| GitHub Pages | Intended gallery and demo host | The project declares canonical paths for deployment. A canonical URL is not proof that a site has been deployed. |
+| GitHub Packages and versioned archives | Separate publication channels | Do not rely on a package command or release download until a published version has been verified. |
+
+### Minimal browser integration
+
+Serve the module, your own images, and this HTML over HTTP. Use stable IDs: they let the host map a selection to its own records even when the presentation changes.
+
+```html
+<sm-specimen-arc id="collection"></sm-specimen-arc>
+
+<script type="module">
+  import "./specimen-arc.js";
+
+  const collection = document.querySelector("#collection");
+  collection.specimens = [
+    {
+      id: "ring",
+      title: "Cobalt ring",
+      description: "A blue glaze pooled in the shallow ridges.",
+      image: "./cobalt-ring.webp",
+      alt: "Blue ridged ceramic ring on a pale background",
+    },
+    {
+      id: "knot",
+      title: "Celadon knot",
+      description: "Two glazed curves meet around an open center.",
+      image: "./celadon-knot.webp",
+      alt: "Green ceramic knot with an open loop",
+    },
+  ];
+  collection.selectedId = "knot";
+  collection.addEventListener("specimenarcchange", ({ detail }) => {
+    console.log(detail.id, detail.specimen.title, detail.source);
+  });
+</script>
+```
+
+| Interface | Contract |
+| --- | --- |
+| `specimens` | Array of records with required `id` and `title`; optional `description`, `image`, and `alt`. Use relative or HTTP(S) artwork URLs. |
+| `selectedId` | Read or set which record is selected from the host. |
+| `value` | Frozen selected record, or `null` when no record is selected. |
+| `specimenarcchange` | A committed user selection delivers frozen `{id, specimen, source}`; source is `pointer`, `keyboard`, or `button`. |
+
+The component controls browsing and disclosure, not metadata validation for a real collection. Filenames in the example are consumer-provided assets, not files from the demo.
+
+## Input and accessibility
+
+| Method | What to do |
+| --- | --- |
+| Mouse or touch | Drag the specimen strip to browse. Use **View specimen** when you want the object label and full description. |
+| Keyboard, switch, or button navigation | Focus **Specimen strip** and use Left/Right, Home, or End. You can also activate **Previous specimen**, **Next specimen**, and **View specimen** without dragging. |
+| Details | Open **Specimen details** for the selected record. Use **Close details** (or Escape) to return without selecting a different record. |
+| Reduced motion | Use the same controls and read the same selection. The path through the collection should not depend on decorative movement. |
+
+Keep titles useful even when images are disabled, and describe a meaningful physical trait in alternative text. Avoid putting critical citations or retrieval steps only inside the interaction; document reference routes separately.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    H["Host: specimen records and initial ID"] --> R["Specimen Arc runtime"]
+    P["Drag on specimen strip"] --> T["Transient strip position"]
+    T --> S["Commit specimen ID"]
+    K["Arrow keys or native navigation"] --> S
+    R --> S
+    S --> V["Render selected object and label"]
+    S --> E["specimenarcchange for user commits"]
+    V --> D["View specimen opens local details"]
+    D --> V
+    E --> H
+```
+
+- **Component**: [the browser module](components/specimen-arc/index.js) registers one element and owns its selection and local details.
+- **Study**: [the demo](components/specimen-arc/demo.html) supplies the ceramic fixture and demonstrates the controls.
+- **Gallery**: [the gallery document](index.html), [styles](studio.css), and [collection plate](art/collection-plate.svg) make the study discoverable. They are not required to use the component.
+
+## Build and verify
+
+```sh
+npm ci
+npm test
+npx playwright install chromium
+npm run build
+npm run test:browser
+npm run serve
+```
+
+| Check | Expected |
+| --- | --- |
+| Previous/Next or Left/Right | Moves selection across the expected records with the correct navigation source. |
+| Home/End | Selects the first or last available record. |
+| Drag, cancel, and release | Preview is not an extra committed selection; the event describes the actual new selection. |
+| Open and close details | The dialog describes the current record and does not change it. |
+| Narrow viewport and reduced motion | Labels and buttons remain available. The page does not scroll sideways. |
+| Public release | Verify the hosted revision and, if published, the versioned download and clean install separately. |
+
+Use the gallery's **Try Specimen Arc** link to exercise the real entry point, not just an imported helper. Give browser checks the same fixture an end user can inspect.
+
+## Documentation and support
+
+| Need | Where to look |
+| --- | --- |
+| Install the module or inspect its API | [Specimen Arc component guide](components/specimen-arc/README.md) |
+| Browse the ceramic fixture | [Specimen Arc demo](components/specimen-arc/demo.html) |
+| Review the typography or visual presentation | [Gallery](index.html) · [Collection artwork](art/collection-plate.svg) |
+| Understand state ownership and integration | [Architecture](docs/ARCHITECTURE.md) · [Integration](docs/INTEGRATION.md) |
+| Review input and testing | [Accessibility](docs/ACCESSIBILITY.md) · [Testing](docs/TESTING.md) |
+| Understand what runs or loads in the browser | [Privacy](docs/PRIVACY.md) |
+| Prepare or verify a release | [Release guide](docs/RELEASE.md) · [Template guide](TEMPLATE.md) |
+| Ask for help or propose a change | [Support](SUPPORT.md) · [Contributing](CONTRIBUTING.md) |
+| Report a security issue privately | [Security policy](SECURITY.md) |
+
+Include the build revision, viewport, browser, input method, reduced-motion setting, and shortest steps to reproduce. Note whether the problem is with the rendered label, the selection state, or the emitted event.
+
+## License and artwork
+
+The original Specimen Meridian UI code is licensed under the [MIT License](LICENSE). The ceramic collection and field plate were created for this project. The gallery imagery illustrates one fixture and is not required by the component runtime.
+
+Made by [Brajesh Kumar](https://github.com/brajesh31-dev) · `brajesh31` / `brajesh31-dev`
