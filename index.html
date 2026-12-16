@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Specimen Meridian UI | An Interactive Field Museum</title>
-<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse original ceramics, compare specimen records, plan an exhibition, and move through a curated shelf of catalogue entries.">
+<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse original ceramics, compare records, plan an exhibition, and keep a local shortlist of specimens.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f3eee1">
 <link rel="canonical" href="https://brajesh31-dev.github.io/specimen-meridian-ui/">
@@ -312,6 +312,27 @@
             <p id="shelf-install-status" role="status" class="release-note"></p>
             <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/shelf-pagination-v1.0.0">View checksummed release</a>
           </div>
+        </div>
+      </article>
+      <article class="study study-bookmark" id="collection-bookmark-tray" aria-labelledby="bookmark-title">
+        <figure class="specimen-figure">
+          <div class="mount"><img src="./components/collection-bookmark-tray/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="Botanical specimen labels sliding into a pale paper collection envelope."></div>
+          <figcaption>SHORTLIST STUDY / PAPER ENVELOPE</figcaption>
+        </figure>
+        <div class="study-content">
+          <p class="catalog-number">10 <span>CURATOR SHORTLIST</span></p>
+          <h3 id="bookmark-title">Collection Bookmark Tray</h3>
+          <p>Collect a short list of specimens in the order you chose them. An explicit limit keeps the tray useful, and the last change can be undone.</p>
+          <dl class="traits">
+            <div><dt>Select</dt><dd>Add or remove an item using its named button.</dd></div>
+            <div><dt>Review</dt><dd>Read bookmarked specimens in the same order you selected them.</dd></div>
+            <div><dt>Undo</dt><dd>Return to the prior shortlist without losing the other choices.</dd></div>
+          </dl>
+          <a class="button" href="./components/collection-bookmark-tray/demo.html">Try Collection Bookmark Tray</a>
+          <nav class="study-nav" aria-label="Collection Bookmark Tray resources">
+            <a href="./components/collection-bookmark-tray/README.md">Component API</a>
+            <a href="./components/collection-bookmark-tray/index.js" download="collection-bookmark-tray.js">Download JS</a>
+          </nav>
         </div>
       </article>
     </section>
