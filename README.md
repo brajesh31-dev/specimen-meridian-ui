@@ -24,6 +24,7 @@ Specimen Meridian studies the space between a gallery overview and a close look.
 - [🗂️ Explore Exhibit Filter](#explore-exhibit-filter)
 - [📐 Explore Display Fit Gauge](#explore-display-fit-gauge)
 - [🗓️ Explore Accession Timeline](#explore-accession-timeline)
+- [🔍 Explore Object Detail Map](#explore-object-detail-map)
 
 ## Tour the first study
 
@@ -53,6 +54,12 @@ Display Fit Gauge compares rectangles in millimeters. The required footprint inc
 [Try Accession Timeline](https://brajesh31-dev.github.io/specimen-meridian-ui/components/accession-timeline/demo.html) · [Read its API](components/accession-timeline/README.md)
 
 Accession Timeline presents an ordered series of collection records. Dates, including ranges and unknown dates, remain literal labels: the host controls the sequence explicitly. Selecting a record reveals its event notes and supplied confidence label. The component does not authenticate provenance or infer dates from a record.
+
+## Explore Object Detail Map
+
+[Try Object Detail Map](https://brajesh31-dev.github.io/specimen-meridian-ui/components/object-detail-map/demo.html) · [Read its API](components/object-detail-map/README.md)
+
+Object Detail Map explains a specific feature on one object. Select a spatial mark or the same name in a separate index. Both controls reveal the same note and keep their selection in sync. This is for reading supplied details, not recording new marks or authenticating an object.
 
 ## Bring your own specimens
 
