@@ -11,6 +11,7 @@ Test the real component from the standalone demo, in addition to the gallery rou
 - [Exercise Exhibit Filter](#exercise-exhibit-filter)
 - [Exercise Display Fit Gauge](#exercise-display-fit-gauge)
 - [Exercise Accession Timeline](#exercise-accession-timeline)
+- [Exercise Object Detail Map](#exercise-object-detail-map)
 
 ## Run a local preview
 
@@ -62,3 +63,7 @@ On a built gallery, run `node scripts/display-fit-browser.mjs`. The fixture fail
 ## Exercise Accession Timeline
 
 Run `node scripts/accession-timeline-browser.mjs` after building. Verify keyboard navigation, the literal date range and unknown label, immutable event payloads, previous and next behavior, and the 390px reduced-motion touch route.
+
+## Exercise Object Detail Map
+
+Run `node scripts/object-detail-browser.mjs` after the site build. Activate a callout by keyboard from the index and confirm the note and plate agree. Select a different callout on the plate and check the same note region and immutable event. Repeat with actual narrow touch and reduced motion.
