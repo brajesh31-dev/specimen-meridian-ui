@@ -131,3 +131,7 @@ h3 { margin: .16em 0 .21em; font-size: clamp(2.5rem, 5.25vw, 4.65rem); line-heig
 .study-compare .specimen-figure{background:#e8e6df}
 .study-compare .mount{background:#eee4d7}
 .study-compare .catalog-number span{color:#445878}
+
+.study-drawers .specimen-figure{background:#e6dbc9}
+.study-drawers .mount{background:#f2e6d2}
+.study-drawers .catalog-number span{color:#635043}
