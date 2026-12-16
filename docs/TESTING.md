@@ -8,6 +8,7 @@ Test the real component from the standalone demo, in addition to the gallery rou
 - [Check the navigation contract](#check-the-navigation-contract)
 - [Check requests and presentation](#check-requests-and-presentation)
 - [Record evidence by channel](#record-evidence-by-channel)
+- [Exercise Exhibit Filter](#exercise-exhibit-filter)
 
 ## Run a local preview
 
@@ -47,3 +48,7 @@ Drive browser coverage through native controls and actual pointer paths. Compare
 ## Record evidence by channel
 
 Record the exact revision, path, environment, observed state, and check status. Separate local execution, matching hosted SHA, archive bytes, and package registries. A GitHub Pages check does not validate an install command. See [Release verification](RELEASE.md) and [Accessibility](ACCESSIBILITY.md).
+
+## Exercise Exhibit Filter
+
+Run `node scripts/exhibit-filter-browser.mjs` on a staged gallery. Use real keyboard input on a named checkbox, check the preview count without changing the result list, then Apply once. Verify Cancel restores the applied selection, empty results are readable, and a 390px touch interaction works with reduced motion.
