@@ -6,6 +6,12 @@ Published component entries describe verified GitHub Packages and release archiv
 
 No changes since the verified component release.
 
+## Exhibit Filter 1.0.0
+
+[Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/exhibit-filter) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/exhibit-filter-v1.0.0) verified.
+
+- Filter collection records by grouped options with distinct preview and applied results, and cancel or clear a draft before committing.
+
 ## Specimen Arc 1.0.0
 
 [Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/specimen-arc) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-arc-v1.0.0) verified.
