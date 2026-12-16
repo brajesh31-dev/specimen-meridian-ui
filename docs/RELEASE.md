@@ -7,6 +7,7 @@ Release only the artifact that was checked. Source, static demo, independent pac
 - [Establish the candidate](#establish-the-candidate)
 - [Run source and interaction checks](#run-source-and-interaction-checks)
 - [Verify the intended channels](#verify-the-intended-channels)
+- [Publish the starter ZIP](#publish-the-starter-zip)
 - [Recover without rewriting releases](#recover-without-rewriting-releases)
 
 ## Establish the candidate
@@ -31,6 +32,10 @@ Inspect the package file list with `npm pack --dry-run --json` from the componen
 | Final template | Repository template is enabled only when the relevant project is complete; verify a fresh copy and distinguish template source from any component archive |
 
 Do not present unverified package versions as installable. Add registry and download instructions only after the corresponding target is proven. Do not expose credentials in commands or reports, and do not publish to public npmjs.com as part of this workflow.
+
+## Publish the starter ZIP
+
+Verify that the project has ten independent component releases, that the GitHub repository exposes **Use this template**, and that main is the only branch. The starter workflow checks exact CI and Pages evidence before generating its tracked-source ZIP. It verifies the archive paths and required files, expands the ZIP into a fresh directory, installs the locked dev tools, and runs tests, documentation checks and a static build. Once published, independently fetch the ZIP and digest and verify the initial source revision. This workflow does not publish another package or modify npmjs.com.
 
 ## Recover without rewriting releases
 
