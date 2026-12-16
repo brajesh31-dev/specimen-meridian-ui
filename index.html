@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Specimen Meridian UI | An Interactive Field Museum</title>
-<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse original ceramics, compare specimen records, plan an exhibition, and open curator notes in an archive drawer.">
+<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse original ceramics, compare specimen records, plan an exhibition, and move through a curated shelf of catalogue entries.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f3eee1">
 <link rel="canonical" href="https://brajesh31-dev.github.io/specimen-meridian-ui/">
@@ -284,6 +284,27 @@
             <p id="drawer-install-status" role="status" class="release-note"></p>
             <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/archive-drawer-list-v1.0.0">View checksummed release</a>
           </div>
+        </div>
+      </article>
+      <article class="study study-shelf" id="shelf-pagination" aria-labelledby="shelf-title">
+        <figure class="specimen-figure">
+          <div class="mount"><img src="./components/shelf-pagination/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="Numbered museum shelf cards beside a paper page ticket in a pale catalogue drawer."></div>
+          <figcaption>SHELF STUDY / CATALOGUE PAGES</figcaption>
+        </figure>
+        <div class="study-content">
+          <p class="catalog-number">09 <span>CATALOGUE NAVIGATION</span></p>
+          <h3 id="shelf-title">Shelf Pagination</h3>
+          <p>Walk through a catalogue by page instead of viewing one specimen at a time. The page ticket gives the exact item range and total count.</p>
+          <dl class="traits">
+            <div><dt>Navigate</dt><dd>Use Previous and Next, or jump to a named page.</dd></div>
+            <div><dt>Orient</dt><dd>Read the current page, item range, and collection size.</dd></div>
+            <div><dt>Adapt</dt><dd>Provide your own records and page size without a gallery dependency.</dd></div>
+          </dl>
+          <a class="button" href="./components/shelf-pagination/demo.html">Try Shelf Pagination</a>
+          <nav class="study-nav" aria-label="Shelf Pagination resources">
+            <a href="./components/shelf-pagination/README.md">Component API</a>
+            <a href="./components/shelf-pagination/index.js" download="shelf-pagination.js">Download JS</a>
+          </nav>
         </div>
       </article>
     </section>
