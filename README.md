@@ -25,6 +25,7 @@ Specimen Meridian studies the space between a gallery overview and a close look.
 - [📐 Explore Display Fit Gauge](#explore-display-fit-gauge)
 - [🗓️ Explore Accession Timeline](#explore-accession-timeline)
 - [🔍 Explore Object Detail Map](#explore-object-detail-map)
+- [📅 Explore Loan Window](#explore-loan-window)
 
 ## Tour the first study
 
@@ -60,6 +61,12 @@ Accession Timeline presents an ordered series of collection records. Dates, incl
 [Try Object Detail Map](https://brajesh31-dev.github.io/specimen-meridian-ui/components/object-detail-map/demo.html) · [Read its API](components/object-detail-map/README.md)
 
 Object Detail Map explains a specific feature on one object. Select a spatial mark or the same name in a separate index. Both controls reveal the same note and keep their selection in sync. This is for reading supplied details, not recording new marks or authenticating an object.
+
+## Explore Loan Window
+
+[Try Loan Window](https://brajesh31-dev.github.io/specimen-meridian-ui/components/loan-window/demo.html) · [Read its API](components/loan-window/README.md)
+
+Loan Window edits a local range of calendar days. Both endpoints are included; the same start and end date is a one-day window. The host can limit dates and mark unavailable days. Apply changes only the local plan. It does not reserve dates, send a request or confer a right to borrow an object.
 
 ## Bring your own specimens
 
