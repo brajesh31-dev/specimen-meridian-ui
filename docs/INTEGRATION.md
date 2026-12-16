@@ -14,6 +14,7 @@ Use a verified standalone module or an install artifact once that artifact is av
 - [Use Object Detail Map](#use-object-detail-map)
 - [Use Loan Window](#use-loan-window)
 - [Use Specimen Compare](#use-specimen-compare)
+- [Use Archive Drawer List](#use-archive-drawer-list)
 
 ## Use a standalone module
 
@@ -87,3 +88,7 @@ Set `.bounds` to allowed ISO civil dates, and `.blackouts` to individual unavail
 ## Use Specimen Compare
 
 Pass records to `<sm-specimen-compare>` through `.specimens`, with stable IDs and independently sourced characteristics. Read `.value` or the changed `specimencomparechange` snapshot for table rows. Do not insert fabricated zeros or placeholder origin titles for unknown fields. The host can set `.leftId`, `.rightId`, and `.differencesOnly` without simulating a user event.
+
+## Use Archive Drawer List
+
+Pass stable records to `<sm-archive-drawer-list>` through `.drawers`, set `.mode` to single or multiple, and use `.openIds` for initial state. Listen for `archivedrawerchange` only for visitor toggles. Notes are literal text; keep formatting or secret handling in the host instead of injecting markup into note content.
