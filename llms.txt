@@ -9,6 +9,7 @@
 - [Exhibit Filter](components/exhibit-filter/README.md): facets, draft state, and applied results.
 - [Display Fit Gauge](components/display-fit-gauge/README.md): footprint, rotation and per-side clearance.
 - [Accession Timeline](components/accession-timeline/README.md): ordered events, date labels, and detail view.
+- [Object Detail Map](components/object-detail-map/README.md): spatial callouts and equivalent named index.
 - [Integration](docs/INTEGRATION.md): host data and event boundaries.
 - [Architecture](docs/ARCHITECTURE.md): selection and dialog behavior.
 - [Accessibility](docs/ACCESSIBILITY.md): keyboard, touch, focus, and reduced motion.
