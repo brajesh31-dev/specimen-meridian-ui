@@ -29,6 +29,7 @@ Specimen Meridian studies the space between a gallery overview and a close look.
 - [⚖️ Explore Specimen Compare](#explore-specimen-compare)
 - [🗄️ Explore Archive Drawer List](#explore-archive-drawer-list)
 - [📇 Explore Shelf Pagination](#explore-shelf-pagination)
+- [🔖 Explore Collection Bookmark Tray](#explore-collection-bookmark-tray)
 
 ## Tour the first study
 
@@ -88,6 +89,12 @@ Archive Drawer List gives curator notes a reliable disclosure UI. Choose a singl
 [Try Shelf Pagination](https://brajesh31-dev.github.io/specimen-meridian-ui/components/shelf-pagination/demo.html) · [Read its API](components/shelf-pagination/README.md)
 
 Shelf Pagination displays one bounded slice of a catalogue. The page number and item range remain readable when a last page contains fewer entries. Unlike Specimen Arc, it is for moving between groups of index cards, not inspecting a single object. The host supplies all records; the element makes no fetch or persistence decisions.
+
+## Explore Collection Bookmark Tray
+
+[Try Collection Bookmark Tray](https://brajesh31-dev.github.io/specimen-meridian-ui/components/collection-bookmark-tray/demo.html) · [Read its API](components/collection-bookmark-tray/README.md)
+
+Collection Bookmark Tray records a small shortlist without changing the source collection. Chosen items retain their selection order, the host can set the capacity, and an explicit undo restores the previous user edit. The component does not persist bookmarks or use an external service.
 
 ## Bring your own specimens
 
