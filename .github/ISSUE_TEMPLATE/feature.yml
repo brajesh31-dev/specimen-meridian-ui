@@ -1,0 +1,23 @@
+name: Feature proposal
+description: Suggest an interaction or integration that serves a distinct visitor task.
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: What is the visitor trying to do?
+      description: "Name the collection task, what currently blocks it, and why a list, grid, or existing control isn't enough."
+    validations:
+      required: true
+  - type: textarea
+    id: interaction
+    attributes:
+      label: What should happen?
+      description: "Describe the intended result, keyboard or button alternative, and how the visitor can cancel or recover."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What evidence would show that it works?
+      description: "Suggest a standalone example or test. Do not attach third-party art unless sharing it is authorized."
