@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/exhibit-filter",
+  "version": "1.0.0",
+  "description": "Apply grouped curatorial facets to a local exhibit collection.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/specimen-meridian-ui.git",
+    "directory": "components/exhibit-filter"
+  },
+  "homepage": "https://brajesh31-dev.github.io/specimen-meridian-ui/components/exhibit-filter/demo.html",
+  "keywords": [
+    "web-components",
+    "museum",
+    "facet-filter",
+    "curator",
+    "specimen-meridian"
+  ]
+}
