@@ -8,6 +8,7 @@ Use a verified standalone module or an install artifact once that artifact is av
 - [Prepare specimen content](#prepare-specimen-content)
 - [Listen to committed state](#listen-to-committed-state)
 - [When not to use an arc](#when-not-to-use-an-arc)
+- [Integrate Exhibit Filter](#integrate-exhibit-filter)
 
 ## Use a standalone module
 
@@ -57,3 +58,7 @@ If the application changes collection records while detail is open, decide what 
 ## When not to use an arc
 
 For a long sortable catalog, search results, or content the visitor needs to compare side by side, a list, grid, or table may be a better baseline. Do not hide essential content inside a decorative drag path. Document any host-side data collection as described in [Privacy](PRIVACY.md).
+
+## Integrate Exhibit Filter
+
+Pass stable globally unique option IDs and each record’s matching tags to `<sm-exhibit-filter>`. Read `.preview` only to give feedback while a visitor edits; use `.value` or `exhibitfilterchange` to render applied results. Persist stable IDs in the host only if your application needs persistence. Treat literal labels as text and use the record ID for navigation if you expose a separate detail route.
