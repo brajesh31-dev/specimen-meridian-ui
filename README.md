@@ -28,6 +28,7 @@ Specimen Meridian studies the space between a gallery overview and a close look.
 - [📅 Explore Loan Window](#explore-loan-window)
 - [⚖️ Explore Specimen Compare](#explore-specimen-compare)
 - [🗄️ Explore Archive Drawer List](#explore-archive-drawer-list)
+- [📇 Explore Shelf Pagination](#explore-shelf-pagination)
 
 ## Tour the first study
 
@@ -81,6 +82,12 @@ Specimen Compare reads two host records into a labeled table. Rows with matching
 [Try Archive Drawer List](https://brajesh31-dev.github.io/specimen-meridian-ui/components/archive-drawer-list/demo.html) · [Read its API](components/archive-drawer-list/README.md)
 
 Archive Drawer List gives curator notes a reliable disclosure UI. Choose a single-open mode when you want a compact reading view, or keep multiple drawers open for comparison. Native buttons indicate which note is expanded. The unfolding paper is decorative and not needed to reach the text.
+
+## Explore Shelf Pagination
+
+[Try Shelf Pagination](https://brajesh31-dev.github.io/specimen-meridian-ui/components/shelf-pagination/demo.html) · [Read its API](components/shelf-pagination/README.md)
+
+Shelf Pagination displays one bounded slice of a catalogue. The page number and item range remain readable when a last page contains fewer entries. Unlike Specimen Arc, it is for moving between groups of index cards, not inspecting a single object. The host supplies all records; the element makes no fetch or persistence decisions.
 
 ## Bring your own specimens
 
