@@ -6,6 +6,12 @@ Published component entries describe verified GitHub Packages and release archiv
 
 No changes since the verified component release.
 
+## Shelf Pagination 1.0.0
+
+[Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/shelf-pagination) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/shelf-pagination-v1.0.0) verified.
+
+- Read a bounded catalogue page with accurate item ranges, a direct jump, and keyboard and touch parity.
+
 ## Archive Drawer List 1.0.0
 
 [Public GitHub package](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/archive-drawer-list) and [checksummed archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/archive-drawer-list-v1.0.0) verified.
