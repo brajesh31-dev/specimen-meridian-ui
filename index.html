@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Specimen Meridian UI | An Interactive Field Museum</title>
-<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse original ceramics, inspect collection records, compare display mounts, and plan a local loan window.">
+<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse original ceramics, inspect collection records, compare specimen characteristics, and plan an exhibition.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f3eee1">
 <link rel="canonical" href="https://brajesh31-dev.github.io/specimen-meridian-ui/">
@@ -228,6 +228,27 @@
             <p id="loan-install-status" role="status" class="release-note"></p>
             <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/loan-window-v1.0.0">View checksummed release</a>
           </div>
+        </div>
+      </article>
+      <article class="study study-compare" id="specimen-compare" aria-labelledby="compare-title">
+        <figure class="specimen-figure">
+          <div class="mount"><img src="./components/specimen-compare/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="Two original porcelain silhouettes in paired specimen trays with a measurement rule."></div>
+          <figcaption>COMPARISON STUDY / PAIRED TRAYS</figcaption>
+        </figure>
+        <div class="study-content">
+          <p class="catalog-number">07 <span>COMPARATIVE VIEW</span></p>
+          <h3 id="compare-title">Specimen Compare</h3>
+          <p>Put two records side by side and compare their material, finish, place of origin, and height. Unrecorded values remain unknown.</p>
+          <dl class="traits">
+            <div><dt>Pair</dt><dd>Choose a specimen for each tray and swap them without losing the pair.</dd></div>
+            <div><dt>Read</dt><dd>Compare a labeled table rather than relying on the ceramic illustrations.</dd></div>
+            <div><dt>Focus</dt><dd>Hide equal rows while keeping both differences and unknowns visible.</dd></div>
+          </dl>
+          <a class="button" href="./components/specimen-compare/demo.html">Try Specimen Compare</a>
+          <nav class="study-nav" aria-label="Specimen Compare resources">
+            <a href="./components/specimen-compare/README.md">Component API</a>
+            <a href="./components/specimen-compare/index.js" download="specimen-compare.js">Download JS</a>
+          </nav>
         </div>
       </article>
     </section>
