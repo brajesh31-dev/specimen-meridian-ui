@@ -23,6 +23,7 @@ Specimen Meridian studies the space between a gallery overview and a close look.
 - [⚖️ License and artwork](#license-and-artwork)
 - [🗂️ Explore Exhibit Filter](#explore-exhibit-filter)
 - [📐 Explore Display Fit Gauge](#explore-display-fit-gauge)
+- [🗓️ Explore Accession Timeline](#explore-accession-timeline)
 
 ## Tour the first study
 
@@ -46,6 +47,12 @@ Exhibit Filter helps people combine options across a small catalog. A porcelain 
 [Try Display Fit Gauge](https://brajesh31-dev.github.io/specimen-meridian-ui/components/display-fit-gauge/demo.html) · [Read its API](components/display-fit-gauge/README.md)
 
 Display Fit Gauge compares rectangles in millimeters. The required footprint includes both sides of the requested clearance. A 90° turn swaps specimen width and depth, and the visual outline and readable remaining dimensions update together. Apply records the chosen geometry only; it does not assess the mount's strength, stability, or suitability for an actual object.
+
+## Explore Accession Timeline
+
+[Try Accession Timeline](https://brajesh31-dev.github.io/specimen-meridian-ui/components/accession-timeline/demo.html) · [Read its API](components/accession-timeline/README.md)
+
+Accession Timeline presents an ordered series of collection records. Dates, including ranges and unknown dates, remain literal labels: the host controls the sequence explicitly. Selecting a record reveals its event notes and supplied confidence label. The component does not authenticate provenance or infer dates from a record.
 
 ## Bring your own specimens
 
