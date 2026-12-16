@@ -13,6 +13,7 @@ The ceramic images explain the collection, but the specimen name, selected posit
 - [Navigate a timeline by event name](#navigate-a-timeline-by-event-name)
 - [Read the map without spatial input](#read-the-map-without-spatial-input)
 - [Loan dates without reading the calendar plate](#loan-dates-without-reading-the-calendar-plate)
+- [Compare specimens with a labeled table](#compare-specimens-with-a-labeled-table)
 
 ## Equivalent inputs
 
@@ -67,3 +68,7 @@ Reach every callout from the visible named index; precisely targeting the illust
 ## Loan dates without reading the calendar plate
 
 The labeled Start date and End date fields work independently of the illustrated date rail. A named status reports the valid count or the constraint that makes the draft invalid. The Apply and Cancel buttons have separate purposes. The date count and error text carry information even when color or animation is unavailable.
+
+## Compare specimens with a labeled table
+
+Choose either record through a labeled native select, then read the Specimen characteristics table. The caption and row labels make the comparison understandable without the artwork. The differences-only checkbox keeps unknown rows available. Swap is a separate action that remains focusable. Reduced motion changes the selected tiles without a transition.
