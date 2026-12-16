@@ -115,3 +115,7 @@ h3 { margin: .16em 0 .21em; font-size: clamp(2.5rem, 5.25vw, 4.65rem); line-heig
 .study-fit .specimen-figure{background:#ede4d6}
 .study-fit .mount{background:#efe5d1}
 .study-fit .catalog-number span{color:#69423b}
+
+.study-timeline .specimen-figure{background:#e9dddd}
+.study-timeline .mount{background:#f2ead7}
+.study-timeline .catalog-number span{color:#614754}
