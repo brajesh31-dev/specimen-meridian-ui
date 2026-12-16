@@ -1,0 +1,44 @@
+# Accessibility
+
+The ceramic images explain the collection, but the specimen name, selected position, and detail controls must all work independently of the images, the curve, and motion.
+
+## Contents
+
+- [Equivalent inputs](#equivalent-inputs)
+- [Detail dialog and focus](#detail-dialog-and-focus)
+- [Motion, layout, and content](#motion-layout-and-content)
+- [Check the final context](#check-the-final-context)
+
+## Equivalent inputs
+
+| Task | Expected equivalent | Validate |
+| --- | --- | --- |
+| Browse adjacent specimens | Activate **Previous specimen** or **Next specimen**, or focus **Specimen strip** and use Left/Right or Home/End | The selected specimen agrees with the visible caption and collection position |
+| Reach a specimen without dragging | Use keyboard navigation and activation | The task does not depend on sweeping along the exact arc |
+| Inspect a piece | Activate **View specimen** | The selected specimen is the one represented by the detail heading |
+| Dismiss detail | Use **Close details** or Escape in **Specimen details** | Focus returns to the source action, or a deliberate fallback if the original opener was removed |
+| Continue reading | Use Tab and Shift+Tab | Closed detail does not intercept focus; the surrounding page remains usable |
+| Use touch and scroll normally | Use visible buttons as well as direct movement | Nearby vertical scrolling does not get mistaken for selection |
+
+Do not translate pointer effects into extra tab stops. Keep static illustration layers out of the focus order. Use meaningful names for Previous, Next, and the detail action, and ensure the rail's accessible structure represents the real interaction rather than styled shapes.
+
+## Detail dialog and focus
+
+Check focus in the browser, not just position on screen. Opening detail must give focus a meaningful target inside. The active dialog should have an accessible name that corresponds to the visible title, and its content should remain readable if the visitor zooms or the image is unavailable. While a modal detail is active, background controls must not take focus. Dismissal should restore a sensible operating position rather than jump to the top of the page.
+
+Avoid competing announcements. A move in a pressed pointer gesture is provisional and does not need to be spoken at frame rate. The committed specimen and the visible detail should agree. If an embedding page adds its own status, test the pattern with assistive technology rather than speaking the same action twice.
+
+## Motion, layout, and content
+
+Enable reduced motion and exercise the complete task, including opening and closing detail. Check the resulting selection and focus, rather than the trajectory. At narrow widths and enlarged text, ensure that reachable names and controls do not overflow or disappear behind the curvature. Test focus contrast over the final light palette and both the darkest and brightest images. Preserve shape, text, or position cues in addition to color.
+
+Choose image alternative text for what matters in the interaction. For example, describe the unglazed foot when it is the distinguishing feature of the piece being inspected. Avoid repeating the adjacent specimen name word-for-word. Decorative type or background flourishes need not be described again.
+
+## Check the final context
+
+1. With only a keyboard, enter the rail, change the selected specimen twice, open detail, dismiss it, and continue through the page.
+2. Repeat with touch or clearly labeled emulation, including a deliberately abandoned input and an ordinary page scroll nearby.
+3. Test at narrow widths, 200% zoom, and reduced motion. Where available, use forced-colors emulation and check visible focus.
+4. Run a manual pass in a named screen reader and browser combination before claiming that combination. Record spoken names, focus order, and whether details announce only as intended.
+
+Automated assertions and emulated touch do not prove real device or screen reader behavior. Record the exact checks you performed using [Testing](TESTING.md).
