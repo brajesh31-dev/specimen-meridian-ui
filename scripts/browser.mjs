@@ -11,6 +11,11 @@ async function open(options){
   const page=await(await browser.newContext(options)).newPage();
   page.on('pageerror',e=>errors.push(e.message));
   assert((await page.goto(base))?.ok());
+  if(options.permissions?.includes('clipboard-read')){
+    await page.getByRole('button',{name:'Copy Specimen Arc install command',exact:true}).click();
+    await page.waitForFunction(()=>document.querySelector('#arc-install-status')?.textContent==='Install command copied.');
+    assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),'npm install @brajesh31-dev/specimen-arc@1.0.0');
+  }
   await page.getByRole('link',{name:'Try Specimen Arc',exact:true}).click();
   await page.evaluate(()=>customElements.whenDefined('sm-specimen-arc'));
   const control=page.locator('sm-specimen-arc');
@@ -26,7 +31,7 @@ try{
     await new Promise(r=>setTimeout(r,70));
   }
   browser=await chromium.launch({executablePath:process.env.MERIDIAN_CHROMIUM||undefined,args:['--no-sandbox']});
-  const d=await open({viewport:{width:1360,height:1000}});
+  const d=await open({viewport:{width:1360,height:1000},permissions:['clipboard-read','clipboard-write']});
   const arc=d.control;
   assert.equal(await d.current(),'celadon');
   const strip=arc.getByLabel('Specimen strip',{exact:true});
