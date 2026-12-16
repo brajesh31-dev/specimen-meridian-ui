@@ -11,6 +11,7 @@ The ceramic images explain the collection, but the specimen name, selected posit
 - [Keyboard-friendly exhibit filtering](#keyboard-friendly-exhibit-filtering)
 - [Read geometry without color](#read-geometry-without-color)
 - [Navigate a timeline by event name](#navigate-a-timeline-by-event-name)
+- [Read the map without spatial input](#read-the-map-without-spatial-input)
 
 ## Equivalent inputs
 
@@ -57,3 +58,7 @@ Native numeric inputs state the dimension and unit. The turn control updates a t
 ## Navigate a timeline by event name
 
 The events are native buttons in a reading order. Use arrows or Home and End while one event is focused, or use Previous and Next. The selected event and its full date label are available in text and the detail region. Under reduced motion the note still updates without a slide animation.
+
+## Read the map without spatial input
+
+Reach every callout from the visible named index; precisely targeting the illustration is optional. The text uses the same name and note as the spatial marker. Active state is described by native button state and visible styling. Under reduced motion the active visual and note still update without an animated reveal.
