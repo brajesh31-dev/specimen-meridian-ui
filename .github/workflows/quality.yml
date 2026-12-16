@@ -37,3 +37,5 @@ jobs:
       - run: npm pack --dry-run ./components/specimen-compare
       - run: node scripts/archive-drawer-browser.mjs
       - run: npm pack --dry-run ./components/archive-drawer-list
+      - run: node scripts/shelf-pagination-browser.mjs
+      - run: npm pack --dry-run ./components/shelf-pagination
