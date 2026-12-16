@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 720" role="img" aria-labelledby="title">
+<title id="title">A muted ceramic footprint and drafting calipers on a parchment mount-fit tray</title>
+<defs><pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M17 0H0v17" fill="none" stroke="#adb39a" stroke-width=".72"/></pattern><pattern id="grit" width="19" height="17" patternUnits="userSpaceOnUse"><path d="m2 9 3-2m7 4 4 1" fill="none" stroke="#9f8065" opacity=".48"/><circle cx="5" cy="14" r="1" fill="#f4ddb7"/></pattern></defs>
+<path d="M0 0h540v720H0z" fill="#eee8d5"/><path d="M33 34h474v651H33z" fill="none" stroke="#a7a18b"/>
+<g fill="#465f4e" font-family="Georgia,serif"><text x="55" y="79" font-size="21" letter-spacing="4">MERIDIAN</text><text x="55" y="134" font-size="43">Display Fit Gauge</text></g>
+<path d="M55 152h430m-430 472h430" stroke="#a4a48d"/>
+<g transform="translate(67 192) rotate(-3 203 193)">
+ <path d="M7 10h406v375H7z" fill="#6b6a52" opacity=".22"/><path d="M0 0h406v375H0z" fill="#e8e9d6" stroke="#99a68e"/>
+ <path d="M12 12h382v350H12z" fill="url(#grid)" stroke="#b8baa3"/>
+ <text x="27" y="44" fill="#52705c" font-family="monospace" font-size="13" letter-spacing="2">F-03 / CALIPER TABLE</text>
+ <path d="M80 76h246v228H80z" fill="#aabd98" fill-opacity=".32" stroke="#68826d" stroke-width="2"/>
+ <path d="M97 94h212v192H97z" fill="none" stroke="#936556" stroke-width="2" stroke-dasharray="6 5"/>
+ <path d="M116 111h174v158H116z" fill="none" stroke="#ae8667" stroke-width="1.6"/>
+ <path d="M148 128c36-23 98-15 122 23 24 39 5 72-31 99-35 21-88 8-105-23-17-33-12-72 14-99z" fill="#d6b28d" stroke="#8a715c" stroke-width="2"/>
+ <path d="M148 128c36-23 98-15 122 23 24 39 5 72-31 99-35 21-88 8-105-23-17-33-12-72 14-99z" fill="url(#grit)"/>
+ <path d="M76 83V65h18m218 0h18v18m-254 216v16h18m218 0h18v-16" fill="none" stroke="#5f785f" stroke-width="3"/>
+ <path d="M55 77v228m-5-228h10m-10 228h10m21 34h246m-246-5v10m246-10v10" fill="none" stroke="#70806d"/>
+ <text x="204" y="356" text-anchor="middle" fill="#5a6959" font-family="monospace" font-size="12" letter-spacing="2">FOOTPRINT / CLEARANCE</text>
+</g>
+<text x="55" y="653" fill="#57705d" font-family="monospace" font-size="14" letter-spacing="1.5">MOUNT STUDY / DRAFTING TRAY F-03</text>
+</svg>
