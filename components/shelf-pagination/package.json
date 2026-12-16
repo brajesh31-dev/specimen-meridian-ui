@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/shelf-pagination",
+  "version": "1.0.0",
+  "description": "Page through bounded local museum shelf records with real index intervals and native controls.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/specimen-meridian-ui.git",
+    "directory": "components/shelf-pagination"
+  },
+  "homepage": "https://brajesh31-dev.github.io/specimen-meridian-ui/components/shelf-pagination/demo.html",
+  "keywords": [
+    "web-components",
+    "museum",
+    "pagination",
+    "catalogue",
+    "specimen-meridian"
+  ]
+}
