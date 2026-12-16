@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Specimen Meridian UI | An Interactive Field Museum</title>
-<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse an original ceramic collection, filter its records, compare display footprints, and read an accession timeline.">
+<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse an original ceramic collection, filter its records, compare mounts, read an accession timeline, and examine details on an object map.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f3eee1">
 <link rel="canonical" href="https://brajesh31-dev.github.io/specimen-meridian-ui/">
@@ -172,6 +172,27 @@
             <p id="timeline-install-status" role="status" class="release-note"></p>
             <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/accession-timeline-v1.0.0">View checksummed release</a>
           </div>
+        </div>
+      </article>
+      <article class="study study-detail" id="object-detail-map" aria-labelledby="detail-title">
+        <figure class="specimen-figure">
+          <div class="mount"><img src="./components/object-detail-map/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="A carved clay relief on a pale museum plate with three numbered detail callouts."></div>
+          <figcaption>DETAIL STUDY / CLAY RELIEF</figcaption>
+        </figure>
+        <div class="study-content">
+          <p class="catalog-number">05 <span>OBJECT INTERPRETATION</span></p>
+          <h3 id="detail-title">Object Detail Map</h3>
+          <p>Read the small marks on a relief. Choose a location on the object or use the same callouts in a named index.</p>
+          <dl class="traits">
+            <div><dt>Locate</dt><dd>Follow the focus marker to a physical feature.</dd></div>
+            <div><dt>Read</dt><dd>Use the same label and note from either control.</dd></div>
+            <div><dt>Adapt</dt><dd>Supply your own descriptive labels and normalized positions.</dd></div>
+          </dl>
+          <a class="button" href="./components/object-detail-map/demo.html">Try Object Detail Map</a>
+          <nav class="study-nav" aria-label="Object Detail Map resources">
+            <a href="./components/object-detail-map/README.md">Component API</a>
+            <a href="./components/object-detail-map/index.js" download="object-detail-map.js">Download JS</a>
+          </nav>
         </div>
       </article>
     </section>
