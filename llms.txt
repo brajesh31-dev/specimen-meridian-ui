@@ -6,6 +6,7 @@
 
 - [Project index](README.md): purpose, component demos, and local development.
 - [Specimen Arc](components/specimen-arc/README.md): props, events, installation and examples.
+- [Exhibit Filter](components/exhibit-filter/README.md): facets, draft state, and applied results.
 - [Integration](docs/INTEGRATION.md): host data and event boundaries.
 - [Architecture](docs/ARCHITECTURE.md): selection and dialog behavior.
 - [Accessibility](docs/ACCESSIBILITY.md): keyboard, touch, focus, and reduced motion.
