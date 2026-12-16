@@ -26,6 +26,7 @@ Specimen Meridian studies the space between a gallery overview and a close look.
 - [🗓️ Explore Accession Timeline](#explore-accession-timeline)
 - [🔍 Explore Object Detail Map](#explore-object-detail-map)
 - [📅 Explore Loan Window](#explore-loan-window)
+- [⚖️ Explore Specimen Compare](#explore-specimen-compare)
 
 ## Tour the first study
 
@@ -67,6 +68,12 @@ Object Detail Map explains a specific feature on one object. Select a spatial ma
 [Try Loan Window](https://brajesh31-dev.github.io/specimen-meridian-ui/components/loan-window/demo.html) · [Read its API](components/loan-window/README.md)
 
 Loan Window edits a local range of calendar days. Both endpoints are included; the same start and end date is a one-day window. The host can limit dates and mark unavailable days. Apply changes only the local plan. It does not reserve dates, send a request or confer a right to borrow an object.
+
+## Explore Specimen Compare
+
+[Try Specimen Compare](https://brajesh31-dev.github.io/specimen-meridian-ui/components/specimen-compare/demo.html) · [Read its API](components/specimen-compare/README.md)
+
+Specimen Compare reads two host records into a labeled table. Rows with matching values can be hidden without hiding differences or unknown values. The two selections can be swapped, and choosing the same specimen intentionally is allowed. Illustrations are descriptive shapes, not measurements or photographs of the supplied records.
 
 ## Bring your own specimens
 
