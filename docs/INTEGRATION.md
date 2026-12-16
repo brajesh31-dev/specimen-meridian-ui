@@ -9,6 +9,7 @@ Use a verified standalone module or an install artifact once that artifact is av
 - [Listen to committed state](#listen-to-committed-state)
 - [When not to use an arc](#when-not-to-use-an-arc)
 - [Integrate Exhibit Filter](#integrate-exhibit-filter)
+- [Use Display Fit Gauge](#use-display-fit-gauge)
 
 ## Use a standalone module
 
@@ -62,3 +63,7 @@ For a long sortable catalog, search results, or content the visitor needs to com
 ## Integrate Exhibit Filter
 
 Pass stable globally unique option IDs and each record’s matching tags to `<sm-exhibit-filter>`. Read `.preview` only to give feedback while a visitor edits; use `.value` or `exhibitfilterchange` to render applied results. Persist stable IDs in the host only if your application needs persistence. Treat literal labels as text and use the record ID for navigation if you expose a separate detail route.
+
+## Use Display Fit Gauge
+
+Set the host `.settings` property with a specimen rectangle, a mount rectangle, per-side clearance in millimeters, and the turn flag. Read `.assessment` for the current draft, or use `.value` and `displayfitgaugechange` for the applied planning state. Do not persist a draft as if it were accepted or use the component to approve physical installations.
