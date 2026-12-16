@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Specimen Meridian UI | An Interactive Field Museum</title>
-<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Try Specimen Arc to browse and examine four original ceramic forms.">
+<meta name="description" content="Specimen Meridian UI by Brajesh Kumar: browser-native collection studies. Browse an original ceramic collection and narrow a labeled exhibit index.">
 <meta name="author" content="Brajesh Kumar (brajesh31 / brajesh31-dev)">
 <meta name="theme-color" content="#f3eee1">
 <link rel="canonical" href="https://brajesh31-dev.github.io/specimen-meridian-ui/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Specimen Meridian UI | An Interactive Field Museum">
-<meta property="og:description" content="Follow a curved museum strip from the whole collection to one ceramic object. Inspect Specimen Arc with touch, mouse, or keyboard.">
+<meta property="og:description" content="Browse a curved ceramic collection or filter an original museum index with keyboard, touch, or mouse.">
 <meta property="og:url" content="https://brajesh31-dev.github.io/specimen-meridian-ui/">
 <meta property="og:image" content="https://brajesh31-dev.github.io/specimen-meridian-ui/art/collection-plate.png">
 <meta property="og:image:width" content="1200">
@@ -88,6 +88,27 @@
             <p id="arc-install-status" role="status" class="release-note"></p>
             <a href="https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-arc-v1.0.0">View checksummed release</a>
           </div>
+        </div>
+      </article>
+      <article class="study study-filter" id="exhibit-filter" aria-labelledby="filter-title">
+        <figure class="specimen-figure">
+          <div class="mount"><img src="./components/exhibit-filter/demo-assets/gallery.svg" width="540" height="720" loading="lazy" alt="Colored accession tags rest in a shallow slot beside a museum material index."></div>
+          <figcaption>ACCESSION STUDY / INDEX TRAY</figcaption>
+        </figure>
+        <div class="study-content">
+          <p class="catalog-number">02 <span>COLLECTION FILTERING</span></p>
+          <h3 id="filter-title">Exhibit Filter</h3>
+          <p>Find specimens by material and finish. Compare the preview count before applying your choices to the exhibited results.</p>
+          <dl class="traits">
+            <div><dt>Group</dt><dd>Select multiple options within a facet to broaden your matches.</dd></div>
+            <div><dt>Narrow</dt><dd>Combine facets to require a match in each selected group.</dd></div>
+            <div><dt>Apply</dt><dd>Keep browsing the committed results until you apply your draft.</dd></div>
+          </dl>
+          <a class="button" href="./components/exhibit-filter/demo.html">Try Exhibit Filter</a>
+          <nav class="study-nav" aria-label="Exhibit Filter resources">
+            <a href="./components/exhibit-filter/README.md">Component API</a>
+            <a href="./components/exhibit-filter/index.js" download="exhibit-filter.js">Download JS</a>
+          </nav>
         </div>
       </article>
     </section>
