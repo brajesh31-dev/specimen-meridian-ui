@@ -100,3 +100,9 @@ h3 { margin: .16em 0 .21em; font-size: clamp(2.5rem, 5.25vw, 4.65rem); line-heig
 @media (forced-colors: active) {
   .button, .catalog-number span { border: 1px solid ButtonText; }
 }
+
+.release-install{display:grid;gap:.45rem;border-top:1px solid var(--rule);margin-top:1rem;padding-top:.85rem;font-size:.89rem}
+.release-install code{background:#e8e9df;color:var(--ink);padding:.45rem .62rem;overflow-wrap:anywhere}
+.release-install button{min-height:44px;width:fit-content;border:1px solid var(--rule);padding:.42rem .65rem;background:#f5efe0;color:var(--ink);font:inherit;cursor:pointer}
+.release-install .folio-label,.release-install p{margin:0}
+.release-install [role=status]:empty{display:none}
