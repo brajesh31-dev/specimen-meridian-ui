@@ -25,3 +25,5 @@ jobs:
       - run: npm pack --dry-run ./components/specimen-arc
       - run: node scripts/exhibit-filter-browser.mjs
       - run: npm pack --dry-run ./components/exhibit-filter
+      - run: node scripts/display-fit-browser.mjs
+      - run: npm pack --dry-run ./components/display-fit-gauge
