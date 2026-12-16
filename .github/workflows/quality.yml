@@ -35,3 +35,5 @@ jobs:
       - run: npm pack --dry-run ./components/loan-window
       - run: node scripts/specimen-compare-browser.mjs
       - run: npm pack --dry-run ./components/specimen-compare
+      - run: node scripts/archive-drawer-browser.mjs
+      - run: npm pack --dry-run ./components/archive-drawer-list
