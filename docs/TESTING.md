@@ -14,6 +14,7 @@ Test the real component from the standalone demo, in addition to the gallery rou
 - [Exercise Object Detail Map](#exercise-object-detail-map)
 - [Exercise Loan Window](#exercise-loan-window)
 - [Exercise Specimen Compare](#exercise-specimen-compare)
+- [Exercise Archive Drawer List](#exercise-archive-drawer-list)
 
 ## Run a local preview
 
@@ -77,3 +78,7 @@ Run `node scripts/loan-window-browser.mjs` after building. Check inclusive endpo
 ## Exercise Specimen Compare
 
 Run `node scripts/specimen-compare-browser.mjs` after building. Verify that swapping changes both selected IDs together, known equal rows disappear from differences-only mode, and unknown values remain visible. Confirm that repeated records are allowed and the 390px reduced-motion touch route works.
+
+## Exercise Archive Drawer List
+
+Run `node scripts/archive-drawer-browser.mjs` after the build. Verify initial state, a keyboard toggle with retained focus, single mode closing the previous panel, multiple mode retaining multiple rows, an immutable event, and 390px reduced-motion touch.
