@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/object-detail-map",
+  "version": "1.0.0",
+  "description": "Locate labelled marks on an object plate and inspect details without editing pins.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/specimen-meridian-ui.git",
+    "directory": "components/object-detail-map"
+  },
+  "homepage": "https://brajesh31-dev.github.io/specimen-meridian-ui/components/object-detail-map/demo.html",
+  "keywords": [
+    "web-components",
+    "museum",
+    "object-detail",
+    "hotspot",
+    "specimen-meridian"
+  ]
+}
