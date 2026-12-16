@@ -9,6 +9,7 @@ The ceramic images explain the collection, but the specimen name, selected posit
 - [Motion, layout, and content](#motion-layout-and-content)
 - [Check the final context](#check-the-final-context)
 - [Keyboard-friendly exhibit filtering](#keyboard-friendly-exhibit-filtering)
+- [Read geometry without color](#read-geometry-without-color)
 
 ## Equivalent inputs
 
@@ -47,3 +48,7 @@ Automated assertions and emulated touch do not prove real device or screen reade
 ## Keyboard-friendly exhibit filtering
 
 Native fieldsets identify the Material and Finish groups; each option is a named checkbox. Use Tab and Space to move and toggle. The preview count is separate from committed results. The applied result and empty state are labeled in text, not only by the art or colored chits. Clear all changes the draft; Apply is a separate button. With reduced motion, the same controls and result state remain available.
+
+## Read geometry without color
+
+Native numeric inputs state the dimension and unit. The turn control updates a text comparison and diagram together. Use the numeric remainder or the stated fit result instead of relying on the outline color. Keyboard and touch can use the same turn, Apply, and Cancel controls, and reduced motion still shows the full geometry.
