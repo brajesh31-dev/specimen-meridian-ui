@@ -103,6 +103,7 @@ npm install @brajesh31-dev/accession-timeline@1.0.0
 npm install @brajesh31-dev/object-detail-map@1.0.0
 npm install @brajesh31-dev/loan-window@1.0.0
 npm install @brajesh31-dev/specimen-compare@1.0.0
+npm install @brajesh31-dev/archive-drawer-list@1.0.0
 ```
 
 [Exhibit Filter 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/exhibit-filter) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/exhibit-filter-v1.0.0).
@@ -116,6 +117,8 @@ npm install @brajesh31-dev/specimen-compare@1.0.0
 [Loan Window 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/loan-window) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/loan-window-v1.0.0).
 
 [Specimen Compare 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/specimen-compare) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/specimen-compare-v1.0.0).
+
+[Archive Drawer List 1.0.0](https://github.com/brajesh31-dev/specimen-meridian-ui/pkgs/npm/archive-drawer-list) also has a [checksummed release archive](https://github.com/brajesh31-dev/specimen-meridian-ui/releases/tag/archive-drawer-list-v1.0.0).
 
 Keep any GitHub Packages credentials out of the project; configure them in your own environment if needed.
 
