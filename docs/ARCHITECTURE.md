@@ -8,6 +8,7 @@ Specimen Meridian UI turns a short sequence of original ceramic studies into an 
 - [Navigation and inspection](#navigation-and-inspection)
 - [What the host controls](#what-the-host-controls)
 - [Extending the collection](#extending-the-collection)
+- [Exhibit Filter decision state](#exhibit-filter-decision-state)
 
 ## Source boundaries
 
@@ -50,3 +51,7 @@ Read the [integration guide](INTEGRATION.md) for persistence and data boundaries
 ## Extending the collection
 
 Add a component only when it gives a visitor a distinct useful task, with a coherent original visual language. Define committed behavior and cancellation before tuning animation. Provide a keyboard route, a touch route, reduced-motion behavior, and a standalone example. Include one stable integration contract and behavior tests that don't assume a particular transition duration. Review [accessibility](ACCESSIBILITY.md), [testing](TESTING.md), and [release evidence](RELEASE.md) separately.
+
+## Exhibit Filter decision state
+
+A facet is a labeled group of option IDs; records reference those IDs by tag. The component matches any selected option within each used facet and requires all used facets. Transient input changes update a preview snapshot so a visitor can see the impact before Apply. The record list uses the committed snapshot. Clear all clears only the preview and Cancel restores committed option IDs. No network query or host persistence occurs automatically.
