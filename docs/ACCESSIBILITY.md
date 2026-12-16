@@ -15,6 +15,7 @@ The ceramic images explain the collection, but the specimen name, selected posit
 - [Loan dates without reading the calendar plate](#loan-dates-without-reading-the-calendar-plate)
 - [Compare specimens with a labeled table](#compare-specimens-with-a-labeled-table)
 - [Reach every drawer by keyboard](#reach-every-drawer-by-keyboard)
+- [Keep page position readable](#keep-page-position-readable)
 
 ## Equivalent inputs
 
@@ -77,3 +78,7 @@ Choose either record through a labeled native select, then read the Specimen cha
 ## Reach every drawer by keyboard
 
 Each drawer uses a named native button and exposes its expanded state and the controlled panel. Tab goes among the buttons, and Space or Enter toggles a drawer. Opening text does not require interpreting the folded paper art. Reduced motion keeps the same expanded state and readable panel without the reveal.
+
+## Keep page position readable
+
+Previous and Next are native buttons, and Go to page is a labeled native selector. The page ticket and status report the actual visible interval and total. The list remains readable under reduced motion and does not rely on a changing card animation to communicate page movement.
