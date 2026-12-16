@@ -16,6 +16,7 @@ Specimen Meridian UI turns a short sequence of original ceramic studies into an 
 - [Specimen Compare row states](#specimen-compare-row-states)
 - [Archive drawer disclosure state](#archive-drawer-disclosure-state)
 - [Shelf Pagination page and range state](#shelf-pagination-page-and-range-state)
+- [Collection Bookmark Tray order and undo](#collection-bookmark-tray-order-and-undo)
 
 ## Source boundaries
 
@@ -90,3 +91,7 @@ The cabinet keeps ordered stable drawer IDs separate from the labels and notes s
 ## Shelf Pagination page and range state
 
 The host supplies ordered records and a bounded page size. The component derives page count and clamps requested pages against the available list. Item positions are inclusive and one based when records exist; an empty collection has page, total, and range zero. Only changed visitor navigation emits the immutable snapshot.
+
+## Collection Bookmark Tray order and undo
+
+Stable record IDs are kept in the order in which the visitor selected them, independent of the host catalogue order. Changing the host record list removes invalid IDs. A full tray does not silently replace a record. Undo restores the most recent prior selection for the current catalogue model. The frozen snapshot contains selected records in display order.
