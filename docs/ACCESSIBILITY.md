@@ -16,6 +16,7 @@ The ceramic images explain the collection, but the specimen name, selected posit
 - [Compare specimens with a labeled table](#compare-specimens-with-a-labeled-table)
 - [Reach every drawer by keyboard](#reach-every-drawer-by-keyboard)
 - [Keep page position readable](#keep-page-position-readable)
+- [Read the shortlist without relying on the envelope](#read-the-shortlist-without-relying-on-the-envelope)
 
 ## Equivalent inputs
 
@@ -82,3 +83,7 @@ Each drawer uses a named native button and exposes its expanded state and the co
 ## Keep page position readable
 
 Previous and Next are native buttons, and Go to page is a labeled native selector. The page ticket and status report the actual visible interval and total. The list remains readable under reduced motion and does not rely on a changing card animation to communicate page movement.
+
+## Read the shortlist without relying on the envelope
+
+Native buttons state the item and whether it can be added or removed. The available catalogue and the current shortlist have separate labels. The capacity and undo behavior are stated in text. Reduced motion retains the same order and state without the paper insertion effect.
