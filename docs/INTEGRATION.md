@@ -13,6 +13,7 @@ Use a verified standalone module or an install artifact once that artifact is av
 - [Use Accession Timeline](#use-accession-timeline)
 - [Use Object Detail Map](#use-object-detail-map)
 - [Use Loan Window](#use-loan-window)
+- [Use Specimen Compare](#use-specimen-compare)
 
 ## Use a standalone module
 
@@ -82,3 +83,7 @@ Pass descriptive records to `<sm-object-detail-map>` through `.details` and supp
 ## Use Loan Window
 
 Set `.bounds` to allowed ISO civil dates, and `.blackouts` to individual unavailable days. Use `.preview` to inspect validation but listen to `loanwindowchange` for a changed valid applied range. Never infer an external reservation from this event. When necessary, validate and save the selected date range in the host.
+
+## Use Specimen Compare
+
+Pass records to `<sm-specimen-compare>` through `.specimens`, with stable IDs and independently sourced characteristics. Read `.value` or the changed `specimencomparechange` snapshot for table rows. Do not insert fabricated zeros or placeholder origin titles for unknown fields. The host can set `.leftId`, `.rightId`, and `.differencesOnly` without simulating a user event.
