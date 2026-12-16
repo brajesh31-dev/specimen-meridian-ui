@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/specimen-compare",
+  "version": "1.0.0",
+  "description": "Compare literal characteristics of two specimens in a local side-by-side study.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/specimen-meridian-ui.git",
+    "directory": "components/specimen-compare"
+  },
+  "homepage": "https://brajesh31-dev.github.io/specimen-meridian-ui/components/specimen-compare/demo.html",
+  "keywords": [
+    "web-components",
+    "museum",
+    "comparison",
+    "specimen",
+    "specimen-meridian"
+  ]
+}
