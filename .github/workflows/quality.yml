@@ -23,3 +23,5 @@ jobs:
       - run: npm run build
       - run: npm run test:browser
       - run: npm pack --dry-run ./components/specimen-arc
+      - run: node scripts/exhibit-filter-browser.mjs
+      - run: npm pack --dry-run ./components/exhibit-filter
