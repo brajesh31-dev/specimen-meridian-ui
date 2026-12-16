@@ -33,3 +33,5 @@ jobs:
       - run: npm pack --dry-run ./components/object-detail-map
       - run: node scripts/loan-window-browser.mjs
       - run: npm pack --dry-run ./components/loan-window
+      - run: node scripts/specimen-compare-browser.mjs
+      - run: npm pack --dry-run ./components/specimen-compare
