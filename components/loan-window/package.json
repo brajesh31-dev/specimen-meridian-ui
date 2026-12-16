@@ -1,0 +1,40 @@
+{
+  "name": "@brajesh31-dev/loan-window",
+  "version": "1.0.0",
+  "description": "Validate and apply a local, inclusive civil-date loan planning window.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": [
+    "./index.js"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/specimen-meridian-ui.git",
+    "directory": "components/loan-window"
+  },
+  "homepage": "https://brajesh31-dev.github.io/specimen-meridian-ui/components/loan-window/demo.html",
+  "keywords": [
+    "web-components",
+    "museum",
+    "date-range",
+    "loan-window",
+    "specimen-meridian"
+  ]
+}
