@@ -10,6 +10,7 @@ Test the real component from the standalone demo, in addition to the gallery rou
 - [Record evidence by channel](#record-evidence-by-channel)
 - [Exercise Exhibit Filter](#exercise-exhibit-filter)
 - [Exercise Display Fit Gauge](#exercise-display-fit-gauge)
+- [Exercise Accession Timeline](#exercise-accession-timeline)
 
 ## Run a local preview
 
@@ -57,3 +58,7 @@ Run `node scripts/exhibit-filter-browser.mjs` on a staged gallery. Use real keyb
 ## Exercise Display Fit Gauge
 
 On a built gallery, run `node scripts/display-fit-browser.mjs`. The fixture fails as drawn and fits when turned. Check both dimensions, then confirm a canceled change restores prior settings without an event. Test the inclusive zero-remainder case with millimeter inputs and the turn interaction at 390px with reduced motion.
+
+## Exercise Accession Timeline
+
+Run `node scripts/accession-timeline-browser.mjs` after building. Verify keyboard navigation, the literal date range and unknown label, immutable event payloads, previous and next behavior, and the 390px reduced-motion touch route.
