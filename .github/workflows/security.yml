@@ -21,7 +21,7 @@ jobs:
           GITLEAKS_ENABLE_COMMENTS: "false"
           GITLEAKS_ENABLE_UPLOAD_ARTIFACT: "false"
   malware-scan:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -29,8 +29,12 @@ jobs:
           persist-credentials: false
       - name: Scan repository source and distributable artwork
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install --no-install-recommends -y clamav clamav-freshclam
+          # Install ClamAV from Ubuntu, not the runner's unrelated third-party sources.
+          ubuntu_sources=/etc/apt/sources.list.d/ubuntu.sources
+          test -r "$ubuntu_sources"
+          apt_sources=(-o "Dir::Etc::sourcelist=$ubuntu_sources" -o Dir::Etc::sourceparts=-)
+          sudo apt-get "${apt_sources[@]}" update -qq
+          sudo apt-get "${apt_sources[@]}" install --no-install-recommends -y clamav clamav-freshclam
           sudo systemctl stop clamav-freshclam || true
           sudo freshclam
           clamscan --infected --recursive --exclude-dir='\.git$' .
